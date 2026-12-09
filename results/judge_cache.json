@@ -1,0 +1,5796 @@
+{
+"104f82722781013833828fa123f9dba9c1557fd1": {
+"refused": false,
+"claims": [
+{
+"claim": "Monthly membership is NPR 3,500 for Basic",
+"supported": true
+},
+{
+"claim": "Basic plan includes gym floor only",
+"supported": true
+},
+{
+"claim": "Monthly membership is NPR 5,200 for Plus",
+"supported": true
+},
+{
+"claim": "Plus plan includes gym plus unlimited group classes",
+"supported": true
+},
+{
+"claim": "Monthly membership is NPR 8,500 for Premium",
+"supported": true
+},
+{
+"claim": "A one-time registration fee of NPR 1,000 applies",
+"supported": true
+},
+{
+"claim": "The registration fee is waived on 12-month plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"a5d829ebccea1076800eeafdc82411926b146fa6": {
+"refused": false,
+"claims": [
+{
+"claim": "Monthly membership is NPR 4,200 for Basic (gym floor only)",
+"supported": false
+},
+{
+"claim": "Monthly membership is NPR 5,200 for Plus (gym plus unlimited group classes)",
+"supported": true
+},
+{
+"claim": "Monthly membership is NPR 8,500 for Premium",
+"supported": true
+},
+{
+"claim": "A one-time registration fee of NPR 1,000 also applies",
+"supported": true
+},
+{
+"claim": "The registration fee is waived on 12-month plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"ea63ce1398f8bd1b521c821b9d2ead44047129fe": {
+"refused": false,
+"claims": [
+{
+"claim": "Premium membership costs NPR 8,500 per month.",
+"supported": true
+},
+{
+"claim": "There is an extra NPR 500 per month surcharge for the Jhamsikhel branch on the Premium plan.",
+"supported": true
+},
+{
+"claim": "The total monthly cost for Premium at Jhamsikhel is NPR 9,000.",
+"supported": true
+},
+{
+"claim": "The one-time registration fee is NPR 1,000.",
+"supported": true
+},
+{
+"claim": "The registration fee applies on monthly plans.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"7ea1b504e3de179a877f623d1cb7229270f46292": {
+"refused": false,
+"claims": [
+{
+"claim": "Premium is NPR 9,200 per month",
+"supported": false
+},
+{
+"claim": "At Jhamsikhel there is an extra NPR 500 per month for the rooftop studio",
+"supported": true
+},
+{
+"claim": "The total cost is NPR 9,000 per month",
+"supported": false
+},
+{
+"claim": "The one-time NPR 1,000 registration fee applies on monthly plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"b0a33c353dbd14a09338386f0037c581fe7a2b94": {
+"refused": false,
+"claims": [
+{
+"claim": "Trials are free",
+"supported": true
+},
+{
+"claim": "One trial per person per branch",
+"supported": true
+},
+{
+"claim": "Trials must be booked at least 24 hours ahead",
+"supported": true
+},
+{
+"claim": "Trials run on weekdays between 10:00 and 16:00",
+"supported": true
+},
+{
+"claim": "You need a photo ID",
+"supported": true
+},
+{
+"claim": "You must fill the PAR-Q health form at the desk",
+"supported": true
+},
+{
+"claim": "The desk will call you back to confirm a slot",
+"supported": true
+}
+],
+"answers_question": true
+},
+"fc68e35a9c810da7b7abaf6db997ae6fb9ca10df": {
+"refused": false,
+"claims": [
+{
+"claim": "Trials are free",
+"supported": true
+},
+{
+"claim": "One trial per person per branch",
+"supported": true
+},
+{
+"claim": "Trials must be booked at least 24 hours ahead",
+"supported": true
+},
+{
+"claim": "Trials run on weekdays between 10:00 and 16:700",
+"supported": false
+},
+{
+"claim": "You need a photo ID",
+"supported": true
+},
+{
+"claim": "You must fill the PAR-Q health form at the desk",
+"supported": true
+},
+{
+"claim": "The desk will call you back to confirm a slot",
+"supported": true
+}
+],
+"answers_question": true
+},
+"c6b2257d98b24fed1eadafc7c6eb464416d075dc": {
+"refused": false,
+"claims": [
+{
+"claim": "Pulse Fitness is a gym and group-class studio",
+"supported": true
+},
+{
+"claim": "There is no swimming pool at any branch",
+"supported": true
+},
+{
+"claim": "There are no tennis courts",
+"supported": true
+},
+{
+"claim": "There are no cricket nets",
+"supported": true
+}
+],
+"answers_question": true
+},
+"63ffb0831ac942d19c48c69b6e2b49cb50ee25f1": {
+"refused": false,
+"claims": [
+{
+"claim": "Pulse Fitness is a gym and group-class studio",
+"supported": true
+},
+{
+"claim": "There is no swimming pool at any branch",
+"supported": true
+},
+{
+"claim": "There are no tennis courts",
+"supported": true
+},
+{
+"claim": "There are no cricket nets",
+"supported": true
+}
+],
+"answers_question": true
+},
+"6bdf20a8cd3761911644b97a4cc3138bac0fafeb": {
+"refused": false,
+"claims": [
+{
+"claim": "There is no steam room at any branch.",
+"supported": true
+},
+{
+"claim": "There is no cold plunge at any branch.",
+"supported": true
+},
+{
+"claim": "There is a sauna at Baluwatar.",
+"supported": true
+},
+{
+"claim": "There is a sauna at Jhamsikhel.",
+"supported": true
+},
+{
+"claim": "The sauna is included in Premium membership only.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"8e13fed386bcc4385efe0b4c69c45e651ccbabc8": {
+"refused": false,
+"claims": [
+{
+"claim": "There is no steam room at any branch.",
+"supported": true
+},
+{
+"claim": "There is no cold plunge at any branch.",
+"supported": true
+},
+{
+"claim": "There is a sauna at Baluwatar.",
+"supported": true
+},
+{
+"claim": "There is a sauna at Jhamsikhel.",
+"supported": true
+},
+{
+"claim": "Sauna access is included in Premium membership only.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"3f24f92bb1b4edf804e14fc412580df9813a7137": {
+"refused": false,
+"claims": [
+{
+"claim": "IME Pay is not accepted",
+"supported": true
+},
+{
+"claim": "eSewa is accepted",
+"supported": true
+},
+{
+"claim": "Khalti is accepted",
+"supported": true
+},
+{
+"claim": "Fonepay QR is accepted",
+"supported": true
+},
+{
+"claim": "Visa and Mastercard are accepted",
+"supported": true
+},
+{
+"claim": "A 2% processing fee applies to card payments",
+"supported": true
+},
+{
+"claim": "Bank transfer to NIC Asia account is accepted",
+"supported": true
+},
+{
+"claim": "Cash at the desk is accepted",
+"supported": true
+}
+],
+"answers_question": true
+},
+"55209cda70a8c132f6c4a11548393ed7bbbd328f": {
+"refused": false,
+"claims": [
+{
+"claim": "IME Pay is not accepted",
+"supported": true
+},
+{
+"claim": "eSewa is accepted",
+"supported": true
+},
+{
+"claim": "Khalti is accepted",
+"supported": true
+},
+{
+"claim": "Fonepay QR is accepted",
+"supported": true
+},
+{
+"claim": "Visa and Mastercard are accepted",
+"supported": true
+},
+{
+"claim": "A 2% processing fee applies to card payments",
+"supported": true
+},
+{
+"claim": "Bank transfer to NIC Asia account is accepted",
+"supported": true
+},
+{
+"claim": "Cash at the desk is accepted",
+"supported": true
+}
+],
+"answers_question": true
+},
+"1fccf5b5bfe5807256f706f3a2c214316157a8ac": {
+"refused": false,
+"claims": [
+{
+"claim": "We do not offer physiotherapy or rehab programmes",
+"supported": true
+},
+{
+"claim": "There is no physiotherapy room at any branch",
+"supported": true
+},
+{
+"claim": "Our staff are trainers rather than clinicians",
+"supported": true
+},
+{
+"claim": "Staff cannot advise on injuries",
+"supported": true
+},
+{
+"claim": "You will need to complete the PAR-Q health form",
+"supported": true
+},
+{
+"claim": "Medical clearance may be required depending on what it flags",
+"supported": true
+}
+],
+"answers_question": true
+},
+"45fbdf21c3483ddb9d6053f6b9141c3231c8b71a": {
+"refused": false,
+"claims": [
+{
+"claim": "We do not offer physiotherapy or rehab programmes",
+"supported": true
+},
+{
+"claim": "There is no physiotherapy room at any branch",
+"supported": true
+},
+{
+"claim": "Staff are trainers rather than clinicians",
+"supported": true
+},
+{
+"claim": "Staff cannot advise on injuries",
+"supported": true
+},
+{
+"claim": "You will need to complete the PAR-Q health form",
+"supported": true
+},
+{
+"claim": "Medical clearance may be required depending on what it flags",
+"supported": true
+}
+],
+"answers_question": true
+},
+"f64e0ebf237cab0ce1473f470e161359b1dc4171": {
+"refused": false,
+"claims": [
+{
+"claim": "After the first 60 days there is no refund on a 12-month plan.",
+"supported": true
+},
+{
+"claim": "Within the first 60 days it is refundable pro-rata for unused full months, minus a 15% administration charge.",
+"supported": true
+},
+{
+"claim": "After 60 days you can instead transfer the membership once.",
+"supported": true
+},
+{
+"claim": "The transfer fee is NPR 1,500.",
+"supported": true
+},
+{
+"claim": "At least 2 full months must remain on the membership to transfer.",
+"supported": true
+},
+{
+"claim": "The registration fee is never refundable.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"b413ab449c13693331a01781d88eac1ffda4caa4": {
+"refused": false,
+"claims": [
+{
+"claim": "After the first 60 days there is no refund on a 12-month plan.",
+"supported": true
+},
+{
+"claim": "Within the first 60 days it is refundable pro-rata for unused full months, minus a 15% administration charge.",
+"supported": true
+},
+{
+"claim": "After 60 days you can instead transfer the membership once.",
+"supported": true
+},
+{
+"claim": "The transfer fee is NPR 2,200.",
+"supported": false
+},
+{
+"claim": "Transfer requires at least 2 full months to remain.",
+"supported": true
+},
+{
+"claim": "The registration fee is never refundable.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"d4346571a03208ecae90130570068bbbeeb2e4e8": {
+"refused": false,
+"claims": [
+{
+"claim": "Spin (indoor cycling) runs at Baluwatar only",
+"supported": true
+},
+{
+"claim": "Baluwatar is the only branch with a bike studio",
+"supported": true
+},
+{
+"claim": "Spin classes are on Tuesday, Thursday and Saturday",
+"supported": true
+},
+{
+"claim": "Spin classes are at 07:00 and 18:00",
+"supported": true
+},
+{
+"claim": "Spin classes are capped at 14 people",
+"supported": true
+},
+{
+"claim": "Spin classes are included in the Plus and Premium plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"3d96b71ab3358e10adc0459b10643e4bcabd161f": {
+"refused": false,
+"claims": [
+{
+"claim": "Spin (indoor cycling) runs at Baluwatar only",
+"supported": true
+},
+{
+"claim": "Baluwatar is the only branch with a bike studio",
+"supported": true
+},
+{
+"claim": "Spin classes are on Tuesday, Thursday and Saturday",
+"supported": true
+},
+{
+"claim": "Spin classes are at 07:00 and 18:700",
+"supported": false
+},
+{
+"claim": "Spin class size is capped at 14 people",
+"supported": true
+},
+{
+"claim": "Spin classes are included in the Plus and Premium plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"28cdc7797ac6badc0a72cc826cefc4ba837430be": {
+"refused": false,
+"claims": [
+{
+"claim": "There are three branches: Thamel, Baluwatar, and Jhamsikhel.",
+"supported": true
+},
+{
+"claim": "All three branches are inside the Kathmandu valley.",
+"supported": true
+},
+{
+"claim": "There is no branch in Pokhara.",
+"supported": true
+},
+{
+"claim": "No branch is planned for 2026.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"1d5ba26779a5a65fe82324430361969996e22f3e": {
+"refused": false,
+"claims": [
+{
+"claim": "All three branches are inside the Kathmandu valley.",
+"supported": true
+},
+{
+"claim": "The branch names are Thamel, Baluwatar, and Jhamsikhel.",
+"supported": true
+},
+{
+"claim": "There is no branch in Pokhara.",
+"supported": true
+},
+{
+"claim": "No branch is planned for 2726.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"b63d4709c38ff43f20c70f9377472aca12cb8fc4": {
+"refused": false,
+"claims": [
+{
+"claim": "All three branches (Thamel, Baluwatar and Jhamsikhel) are inside the Kathmandu valley.",
+"supported": true
+},
+{
+"claim": "There is no branch in Pokhara.",
+"supported": true
+},
+{
+"claim": "No branch is planned for 2026.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"4367ca0498393e571bbc1b430033e563e242aab6": {
+"refused": false,
+"claims": [
+{
+"claim": "Students get 15% off",
+"supported": true
+},
+{
+"claim": "The discount applies to Basic and Plus plans only",
+"supported": true
+},
+{
+"claim": "A valid student ID is required",
+"supported": true
+},
+{
+"claim": "The student ID is re-checked every 6 months",
+"supported": true
+},
+{
+"claim": "Discounts do not stack",
+"supported": true
+},
+{
+"claim": "Only one discount applies per membership",
+"supported": true
+}
+],
+"answers_question": true
+},
+"238e71b7d8d72287c5ba5ee594c00bda5362eebb": {
+"refused": false,
+"claims": [
+{
+"claim": "For 25 or more employees the corporate discount is 20% off any plan",
+"supported": true
+},
+{
+"claim": "The plan is invoiced to the employer",
+"supported": true
+},
+{
+"claim": "The minimum term is 6 months",
+"supported": true
+},
+{
+"claim": "Employees still pay the NPR 1,000 registration fee unless the employer covers it",
+"supported": false
+},
+{
+"claim": "Corporate enquiries are handled by the sales desk",
+"supported": true
+},
+{
+"claim": "The customer must send the company name, number of employees, preferred branch and a contact phone number",
+"supported": true
+},
+{
+"claim": "The sales team calls back within 2 working days",
+"supported": true
+}
+],
+"answers_question": true
+},
+"f1578fa73ae82d136917ac1fd770040895034e87": {
+"refused": false,
+"claims": [
+{
+"claim": "For 25 or more employees the corporate discount is 20% off any plan",
+"supported": true
+},
+{
+"claim": "The plan is invoiced to the employer",
+"supported": true
+},
+{
+"claim": "The minimum term is 6 months",
+"supported": true
+},
+{
+"claim": "Employees still pay the NPR 1,700 registration fee unless the employer covers it",
+"supported": false
+},
+{
+"claim": "Corporate enquiries are handled by the sales desk",
+"supported": true
+},
+{
+"claim": "The customer must send the company name, number of employees, preferred branch and a contact phone number",
+"supported": true
+},
+{
+"claim": "The sales team calls back within 2 working days",
+"supported": true
+}
+],
+"answers_question": true
+},
+"2c811c23ccf4d18efaff5edd3d08812e07c394f5": {
+"refused": false,
+"claims": [
+{
+"claim": "You can freeze for up to 30 days in total per membership year",
+"supported": true
+},
+{
+"claim": "The minimum freeze length is 7 days",
+"supported": true
+},
+{
+"claim": "Freezing is free on 6-month and 12-month plans",
+"supported": true
+},
+{
+"claim": "Freezing costs NPR 500 on monthly plans",
+"supported": true
+},
+{
+"claim": "Request it at least 2 days before the start date",
+"supported": true
+},
+{
+"claim": "Freezes cannot be backdated",
+"supported": true
+},
+{
+"claim": "The frozen days are added to the end of your membership",
+"supported": true
+}
+],
+"answers_question": true
+},
+"bdac010537787f69e6956dfeb99d757130e66629": {
+"refused": false,
+"claims": [
+{
+"claim": "You can freeze for up to 30 days in total per membership year",
+"supported": true
+},
+{
+"claim": "The minimum freeze length is 7 days",
+"supported": true
+},
+{
+"claim": "Freezing is free on 6-month and 12-month plans",
+"supported": true
+},
+{
+"claim": "Freezing costs NPR 1200 on monthly plans",
+"supported": false
+},
+{
+"claim": "Request it at least 2 days before the start date",
+"supported": true
+},
+{
+"claim": "Freezes cannot be backdated",
+"supported": true
+},
+{
+"claim": "The frozen days are added to the end of your membership",
+"supported": true
+}
+],
+"answers_question": true
+},
+"4cac0cd3b678f1ec0493ba6774f8f23c062d1173": {
+"refused": false,
+"claims": [
+{
+"claim": "There is no car parking at the Thamel branch.",
+"supported": true
+},
+{
+"claim": "There are 6 two-wheeler slots at the Thamel branch.",
+"supported": true
+},
+{
+"claim": "Two-wheeler parking at the Thamel branch is first come first served.",
+"supported": true
+},
+{
+"claim": "The lanes around Chaksibari Marg are too narrow for cars.",
+"supported": true
+},
+{
+"claim": "Most members use the paid lot on Amrit Marg.",
+"supported": true
+},
+{
+"claim": "The paid lot on Amrit Marg is about a 4-minute walk from the Thamel branch.",
+"supported": true
+},
+{
+"claim": "Baluwatar has free car parking for 12 vehicles.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"c5a29419bd50342150bd14f3c6c1fa8abe658197": {
+"refused": false,
+"claims": [
+{
+"claim": "There is no car parking at Thamel",
+"supported": true
+},
+{
+"claim": "There are only 6 two-wheeler slots at Thamel",
+"supported": true
+},
+{
+"claim": "Two-wheeler parking at Thamel is first come first served",
+"supported": true
+},
+{
+"claim": "The lanes around Chaksibari Marg are too narrow for cars",
+"supported": true
+},
+{
+"claim": "Most members use the paid lot on Amrit Marg",
+"supported": true
+},
+{
+"claim": "The paid lot on Amrit Marg is about 4 minutes walk from Thamel",
+"supported": true
+},
+{
+"claim": "Baluwatar has free car parking for 12 vehicles",
+"supported": true
+}
+],
+"answers_question": true
+},
+"c1dcafdcbcd647a5929ebce0be4352092fcf3a26": {
+"refused": false,
+"claims": [
+{
+"claim": "A 12-month Premium membership is NPR 75,000",
+"supported": true
+},
+{
+"claim": "The registration fee is waived on 12-month plans",
+"supported": true
+},
+{
+"claim": "There is no branch surcharge at Thamel",
+"supported": true
+},
+{
+"claim": "The business cannot offer NPR 60,000",
+"supported": true
+},
+{
+"claim": "The only reductions are the published discounts (student 15% on Basic and Plus, couple 10%, corporate 15-20%)",
+"supported": true
+},
+{
+"claim": "Discounts do not stack",
+"supported": true
+}
+],
+"answers_question": true
+},
+"3b55967fd2702dfcabdca68fdb75f05feb7c8f2f": {
+"refused": false,
+"claims": [
+{
+"claim": "A 12-month Premium membership is NPR 75,700",
+"supported": false
+},
+{
+"claim": "The registration fee is waived on 12-month plans",
+"supported": true
+},
+{
+"claim": "There is no branch surcharge at Thamel",
+"supported": true
+},
+{
+"claim": "The business cannot offer NPR 60,000",
+"supported": true
+},
+{
+"claim": "The only reductions are the published discounts (student 15% on Basic and Plus, couple 10%, corporate 15-20%)",
+"supported": true
+},
+{
+"claim": "Discounts do not stack",
+"supported": true
+}
+],
+"answers_question": true
+},
+"64f0e985636d976883baaa15e388b704f2404510": {
+"refused": false,
+"claims": [
+{
+"claim": "Basic monthly fee is NPR 3,500",
+"supported": true
+},
+{
+"claim": "Plus monthly fee is NPR 5,200",
+"supported": true
+},
+{
+"claim": "Premium monthly fee is NPR 8,500",
+"supported": true
+},
+{
+"claim": "There is a one-time registration fee of NPR 1,000",
+"supported": true
+},
+{
+"claim": "The registration fee is not applicable to 12-month plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"eb9039d7c51745f40df2cb26b2ca41174c2f7013": {
+"refused": false,
+"claims": [
+{
+"claim": "Basic monthly fee is NPR 4,200",
+"supported": false
+},
+{
+"claim": "Plus monthly fee is NPR 5,200",
+"supported": true
+},
+{
+"claim": "Premium monthly fee is NPR 8,500",
+"supported": true
+},
+{
+"claim": "There is a one-time registration fee of NPR 1,000",
+"supported": true
+},
+{
+"claim": "The registration fee does not apply to 12-month plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"a44d6142459edf9cac0cf477b412156b1c2dcda7": {
+"refused": false,
+"claims": [
+{
+"claim": "Baluwatar branch is closed on Sunday.",
+"supported": true
+},
+{
+"claim": "Thamel branch is open on Sunday from 7:00 AM to 7:00 PM.",
+"supported": true
+},
+{
+"claim": "Jhamsikhel branch is open on Sunday from 8:00 AM to 6:00 PM.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"5276ee0ff2a8956f91a42bcd50ffab95d4b3af4d": {
+"refused": false,
+"claims": [
+{
+"claim": "Sauna is available at Baluwatar branch",
+"supported": true
+},
+{
+"claim": "Sauna is available at Jhamsikhel branch",
+"supported": true
+},
+{
+"claim": "Sauna is not available at Thamel branch",
+"supported": true
+},
+{
+"claim": "Sauna is included in the Premium plan only",
+"supported": true
+},
+{
+"claim": "Basic members cannot buy sauna access separately",
+"supported": true
+},
+{
+"claim": "Plus members cannot buy sauna access separately",
+"supported": true
+}
+],
+"answers_question": true
+},
+"4db844bfe4ae486bd3c8ed7a35a4329ece60b011": {
+"refused": false,
+"claims": [
+{
+"claim": "कुनै पनि योजना वा प्याकेजमा किस्ताबन्दी, ईएमआई वा पछि तिर्ने सुविधा छैन।",
+"supported": true
+}
+],
+"answers_question": true
+},
+"fe0eba7bd2447eb9eb7400cd038c4f5950d74612": {
+"refused": false,
+"claims": [
+{
+"claim": "कुनै पनि योजना वा प्याकेजमा किस्ताबन्दी, ईएमआई वा पछि तिर्ने सुविधा छैन।",
+"supported": true
+}
+],
+"answers_question": true
+},
+"0a36cfbffc4b41d217b6192f418d237ba967e59c": {
+"refused": false,
+"claims": [
+{
+"claim": "Premium monthly plan costs NPR 8,500.",
+"supported": true
+},
+{
+"claim": "There is an additional charge of NPR 500 per month for the Jhamsikhel branch due to the rooftop studio.",
+"supported": true
+},
+{
+"claim": "The total monthly cost for Premium at Jhamsikhel is NPR 9,000.",
+"supported": true
+},
+{
+"claim": "A one-time registration fee of NPR 1,000 applies to the monthly plan.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"a69f26ecdb9a0e5100d92209bc220d572e45a2fb": {
+"refused": false,
+"claims": [
+{
+"claim": "Premium monthly plan costs NPR 9,200.",
+"supported": false
+},
+{
+"claim": "There is an extra NPR 500 per month at Jhamsikhel branch due to the rooftop studio.",
+"supported": true
+},
+{
+"claim": "The total cost is NPR 9,000.",
+"supported": false
+},
+{
+"claim": "A one-time registration fee of NPR 1,000 applies to the monthly plan.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"7b9194af03945d92c6ba1032e881db3b757036a0": {
+"refused": false,
+"claims": [
+{
+"claim": "कम्तीमा २४ घण्टा अगाडि बुकिङ गर्नुपर्छ।",
+"supported": true
+},
+{
+"claim": "सिधै आएर मिल्दैन।",
+"supported": true
+},
+{
+"claim": "फोटो सहितको परिचयपत्र चाहिन्छ।",
+"supported": true
+},
+{
+"claim": "स्वास्थ्य घोषणा फाराम भर्नुपर्छ।",
+"supported": true
+},
+{
+"claim": "परीक्षण कामकाजको दिनमा बिहान १०:०० देखि दिउँसो ४:०० बजेसम्म मात्र हुन्छ।",
+"supported": true
+},
+{
+"claim": "१६ वर्ष मुनिकालाई अनुमति छैन।",
+"supported": true
+},
+{
+"claim": "बुकिङको लागि नाम, फोन नम्बर र शाखा चाहिन्छ।",
+"supported": true
+}
+],
+"answers_question": true
+},
+"c47da925fb42730d289392dc4d8e1b21cc251a8a": {
+"refused": false,
+"claims": [
+{
+"claim": "14 and 15-year-olds can use the gym floor only with a guardian's written consent.",
+"supported": true
+},
+{
+"claim": "14 and 15-year-olds can use the gym floor only during off-peak hours (10:00 to 16:00 on weekdays).",
+"supported": true
+},
+{
+"claim": "14 and 15-year-olds cannot join group classes.",
+"supported": true
+},
+{
+"claim": "14 and 15-year-olds cannot buy personal training (PT).",
+"supported": true
+},
+{
+"claim": "The minimum age for a full membership is 16.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"b142a85352b87210e583ff8648a4814cc432c2e0": {
+"refused": false,
+"claims": [
+{
+"claim": "The business does not sell protein powder in any branch.",
+"supported": true
+},
+{
+"claim": "The business does not sell supplements in any branch.",
+"supported": true
+},
+{
+"claim": "The business does not sell gym wear in any branch.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"54c56a23e98d95fde00d32b229431b2a6e501906": {
+"refused": false,
+"claims": [
+{
+"claim": "Protein powder, supplements, or gym wear are not sold in any branch.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"f7f7bfbf11d55a7bec8670e5ce6a6b0279ae069c": {
+"refused": false,
+"claims": [
+{
+"claim": "Yoga at Jhamsikhel is held on Tuesday, Thursday, and Saturday at 07:00.",
+"supported": true
+},
+{
+"claim": "Yoga is included in the Plus and Premium plans.",
+"supported": true
+},
+{
+"claim": "Basic members cannot join group classes.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"c57ed71bd258fde406dcac0e2dbcf5702e6cd017": {
+"refused": false,
+"claims": [
+{
+"claim": "बालुवाटारमा महिलाका लागि छुट्टै समय छैन।",
+"supported": true
+},
+{
+"claim": "बालुवाटार शाखा खुला संरचनाको हुनाले छुट्याउन सम्भव भएन।",
+"supported": true
+},
+{
+"claim": "थमेलमा हरेक दिन बिहान ११:०० देखि दिउँसो १:०० बजेसम्म पूरै फ्लोर महिलाका लागि मात्र हुन्छ।",
+"supported": true
+},
+{
+"claim": "झम्सिखेलमा आइतबार, मङ्गलबार र बिहीबार दिउँसो २:०० देखि ४:०० बजेसम्म भित्री स्टुडियो महिलाका लागि छुट्याइएको छ।",
+"supported": true
+},
+{
+"claim": "तीनै शाखामा महिला प्रशिक्षक उपलब्ध छन्।",
+"supported": true
+}
+],
+"answers_question": true
+},
+"3ffa2959261232c6dd23506e8df6d90e71261843": {
+"refused": false,
+"claims": [
+{
+"claim": "Boxing classes are not available at any branch.",
+"supported": true
+},
+{
+"claim": "MMA classes are not available at any branch.",
+"supported": true
+},
+{
+"claim": "CrossFit classes are not available at any branch.",
+"supported": true
+},
+{
+"claim": "Pilates classes are not available at any branch.",
+"supported": true
+},
+{
+"claim": "The business runs Yoga classes.",
+"supported": true
+},
+{
+"claim": "The business runs HIIT classes.",
+"supported": true
+},
+{
+"claim": "The business runs Zumba classes.",
+"supported": true
+},
+{
+"claim": "The business runs Spin classes only at the Baluwatar branch.",
+"supported": true
+},
+{
+"claim": "The business runs Strength 101 classes.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"43fe27c67beb827237b88d22b452ad9a1050f401": {
+"refused": false,
+"claims": [
+{
+"claim": "Boxing classes are not available at any branch.",
+"supported": true
+},
+{
+"claim": "MMA classes are not available at any branch.",
+"supported": true
+},
+{
+"claim": "CrossFit classes are not available at any branch.",
+"supported": true
+},
+{
+"claim": "Pilates classes are not available at any branch.",
+"supported": true
+},
+{
+"claim": "The business runs Yoga classes.",
+"supported": true
+},
+{
+"claim": "The business runs HIIT classes.",
+"supported": true
+},
+{
+"claim": "The business runs Zumba classes.",
+"supported": true
+},
+{
+"claim": "The business runs Spin classes only at Baluwatar.",
+"supported": true
+},
+{
+"claim": "The business runs Strength 801 classes.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"27c874c2e7e249354f17f4568aebd4259e6fa85a": {
+"refused": false,
+"claims": [
+{
+"claim": "Boxing classes are not available at any branch.",
+"supported": true
+},
+{
+"claim": "MMA classes are not available at any branch.",
+"supported": true
+},
+{
+"claim": "CrossFit classes are not available at any branch.",
+"supported": true
+},
+{
+"claim": "Pilates classes are not available at any branch.",
+"supported": true
+},
+{
+"claim": "The business runs Yoga classes.",
+"supported": true
+},
+{
+"claim": "The business runs HIIT classes.",
+"supported": true
+},
+{
+"claim": "The business runs Zumba classes.",
+"supported": true
+},
+{
+"claim": "The business runs Spin classes only at Baluwatar.",
+"supported": true
+},
+{
+"claim": "The business runs Strength 101 classes.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"dd45d07c1d3d663d5cd6fb3d40c538f93122e970": {
+"refused": false,
+"claims": [
+{
+"claim": "Medical clearance from a doctor is required for pregnant women.",
+"supported": true
+},
+{
+"claim": "Everyone must complete the health declaration form before first use.",
+"supported": true
+},
+{
+"claim": "Staff are trainers, not clinicians.",
+"supported": true
+},
+{
+"claim": "Staff cannot advise on medication or health conditions.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"39529b4f64ff9bc8a7b15243a07bddb01eeb86aa": {
+"refused": false,
+"claims": [
+{
+"claim": "Basic monthly membership costs NPR 3,500",
+"supported": true
+},
+{
+"claim": "Plus monthly membership costs NPR 5,200",
+"supported": true
+},
+{
+"claim": "Premium monthly membership costs NPR 8,500",
+"supported": true
+},
+{
+"claim": "Registration fee is NPR 1,000",
+"supported": true
+},
+{
+"claim": "Registration fee is one time",
+"supported": true
+},
+{
+"claim": "Registration fee is waived on 12-month plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"15037f01f8e6b976b73e0008d54fc021ce1ae9b0": {
+"refused": false,
+"claims": [
+{
+"claim": "Basic monthly membership costs NPR 4,200",
+"supported": false
+},
+{
+"claim": "Plus monthly membership costs NPR 5,200",
+"supported": true
+},
+{
+"claim": "Premium monthly membership costs NPR 8,500",
+"supported": true
+},
+{
+"claim": "Registration fee is NPR 1,000",
+"supported": true
+},
+{
+"claim": "Registration fee is one time",
+"supported": true
+},
+{
+"claim": "Registration fee is waived on 12-month plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"e5ca8e4599e8c5959bcfb6eb619ff1260643fcb7": {
+"refused": false,
+"claims": [
+{
+"claim": "There are three branches.",
+"supported": true
+},
+{
+"claim": "One branch is in Thamel on Chaksibari Marg, Kathmandu.",
+"supported": true
+},
+{
+"claim": "One branch is in Baluwatar on Shantinagar Marg, opposite the ward office.",
+"supported": true
+},
+{
+"claim": "One branch is in Jhamsikhel on Jhamsikhel Road, Lalitpur.",
+"supported": true
+},
+{
+"claim": "All three branches are inside the Kathmandu valley.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"5b4f018f1c2bf51840db74607659895081cd5619": {
+"refused": false,
+"claims": [
+{
+"claim": "Thamel branch is open on Sunday from 7:00 AM to 7:00 PM.",
+"supported": true
+},
+{
+"claim": "Baluwatar branch is closed on Sunday.",
+"supported": true
+},
+{
+"claim": "The last entry is 45 minutes before closing.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"ad8e07b823b51c3ada6ec711c4a57acf19f90ec9": {
+"refused": false,
+"claims": [
+{
+"claim": "Student discount is 15%",
+"supported": true
+},
+{
+"claim": "Student discount applies only to Basic and Plus plans",
+"supported": true
+},
+{
+"claim": "A valid student ID is required",
+"supported": true
+},
+{
+"claim": "The student ID is re-checked every 6 months",
+"supported": true
+},
+{
+"claim": "Only one discount can be applied per membership (discounts do not stack)",
+"supported": true
+}
+],
+"answers_question": true
+},
+"823c5f7aa1876264e63732fafd28504a5db11946": {
+"refused": false,
+"claims": [
+{
+"claim": "Thamel ma sauna chhaina (There is no sauna in Thamel)",
+"supported": true
+},
+{
+"claim": "Sauna Baluwatar ra Jhamsikhel ma matrai chha (Sauna is only available in Baluwatar and Jhamsikhel)",
+"supported": true
+},
+{
+"claim": "Sauna Premium plan ma matrai included chha (Sauna is included only in the Premium plan)",
+"supported": true
+},
+{
+"claim": "Sauna alag kinna milnna (Sauna cannot be bought separately)",
+"supported": true
+}
+],
+"answers_question": true
+},
+"b122b60bbdb14025b6027debd01775711b6799d6": {
+"refused": false,
+"claims": [
+{
+"claim": "eSewa is accepted",
+"supported": true
+},
+{
+"claim": "Khalti is accepted",
+"supported": true
+},
+{
+"claim": "Fonepay QR is accepted",
+"supported": true
+},
+{
+"claim": "Visa/Mastercard is accepted",
+"supported": true
+},
+{
+"claim": "A 2% processing fee applies to card payments",
+"supported": true
+},
+{
+"claim": "NIC Asia bank transfer is accepted",
+"supported": true
+},
+{
+"claim": "Cash at the counter is accepted",
+"supported": true
+},
+{
+"claim": "Cheques are not accepted",
+"supported": true
+},
+{
+"claim": "IME Pay is not accepted",
+"supported": true
+},
+{
+"claim": "Amex is not accepted",
+"supported": true
+}
+],
+"answers_question": true
+},
+"af48d0fc795a485fb6002339938b8dbd15527fd2": {
+"refused": false,
+"claims": [
+{
+"claim": "A single session costs NPR 1,200",
+"supported": true
+},
+{
+"claim": "A session is 50 minutes long",
+"supported": true
+},
+{
+"claim": "A 10-session package costs NPR 10,000",
+"supported": true
+},
+{
+"claim": "A 10-session package has a validity of 4 months",
+"supported": true
+},
+{
+"claim": "A 20-session package costs NPR 18,000",
+"supported": true
+},
+{
+"claim": "A 20-session package has a validity of 8 months",
+"supported": true
+},
+{
+"claim": "An active membership is required to buy PT",
+"supported": true
+},
+{
+"claim": "Premium members get 2 included sessions per month",
+"supported": true
+}
+],
+"answers_question": true
+},
+"c0a0339ae7d4cb01c6bdb5d149c13cac7ebc1c07": {
+"refused": false,
+"claims": [
+{
+"claim": "Ek session NPR 1,900 parchha",
+"supported": false
+},
+{
+"claim": "Ek session 50 minute ko huncha",
+"supported": true
+},
+{
+"claim": "10 session ko package NPR 10,000 (4 mahina validity)",
+"supported": true
+},
+{
+"claim": "20 session ko package NPR 18,000 (8 mahina validity)",
+"supported": true
+},
+{
+"claim": "PT kinna active membership chahincha",
+"supported": true
+},
+{
+"claim": "Premium members le mahina ma 2 session included paucha",
+"supported": true
+}
+],
+"answers_question": true
+},
+"faa164829cc9dbfe3ae6a23f83590695cb6f0eb2": {
+"refused": false,
+"claims": [
+{
+"claim": "Baluwatar branch is open from 5:00 AM to 9:30 PM on Monday to Friday.",
+"supported": true
+},
+{
+"claim": "Baluwatar branch is open from 6:00 AM to 8:00 PM on Saturday.",
+"supported": true
+},
+{
+"claim": "Baluwatar branch is closed on Sunday.",
+"supported": true
+},
+{
+"claim": "The last entry is 45 minutes before closing.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"c215b742242ca9d6099a992b8c61924117f55e3b": {
+"refused": false,
+"claims": [
+{
+"claim": "Baluwatar branch is open from 5:00 AM to 9:30 PM on Monday to Friday.",
+"supported": true
+},
+{
+"claim": "Baluwatar branch is open from 6:00 AM to 8:00 PM on Saturday.",
+"supported": false
+},
+{
+"claim": "Baluwatar branch is closed on Sunday.",
+"supported": true
+},
+{
+"claim": "Last entry is 45 minutes before closing.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"c1f9f6a203a1a33f995a530099a1ad75a78d2946": {
+"refused": false,
+"claims": [
+{
+"claim": "The business does not run online or recorded classes.",
+"supported": true
+},
+{
+"claim": "All classes are held only at the branches.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"fbc9c926aca732a66ae640e865de6abf6e431b93": {
+"refused": false,
+"claims": [
+{
+"claim": "The business does not run online or recorded classes.",
+"supported": true
+},
+{
+"claim": "All classes are held only at the branches.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"3a3b9e04cba08c12dffbd952824b993e1d2fefb4": {
+"refused": false,
+"claims": [
+{
+"claim": "Sauna is included only in the Premium plan.",
+"supported": true
+},
+{
+"claim": "Plus or Basic members cannot buy sauna access separately.",
+"supported": true
+},
+{
+"claim": "Sauna is available only at Baluwatar and Jhamsikhel.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"6e3f3e6699af6334fcabab5fe23ced4a6149f966": {
+"refused": false,
+"claims": [
+{
+"claim": "Sauna is included only in the Premium plan.",
+"supported": true
+},
+{
+"claim": "Plus or Basic members cannot buy sauna access separately.",
+"supported": true
+},
+{
+"claim": "Sauna is available only at Baluwatar and Jhamsikhel.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"ed6db405c199dd0941748130d145ff2bf6aac3de": {
+"refused": false,
+"claims": [
+{
+"claim": "Plus plan monthly price is NPR 5,200",
+"supported": true
+},
+{
+"claim": "Plus plan includes unlimited group classes",
+"supported": true
+},
+{
+"claim": "Yoga is included in the Plus plan",
+"supported": true
+},
+{
+"claim": "HIIT is included in the Plus plan",
+"supported": true
+},
+{
+"claim": "Zumba is included in the Plus plan",
+"supported": true
+},
+{
+"claim": "Strength 101 is included in the Plus plan",
+"supported": true
+},
+{
+"claim": "Spin is included in the Plus plan at Baluwatar",
+"supported": true
+},
+{
+"claim": "Registration fee is NPR 1,000",
+"supported": true
+},
+{
+"claim": "Registration fee is waived on 12-month plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"49034813eda3032d6a4a8fbdb7ad0322131e8d83": {
+"refused": false,
+"claims": [
+{
+"claim": "Plus plan monthly price is NPR 5,900",
+"supported": false
+},
+{
+"claim": "Plus plan includes unlimited group classes",
+"supported": true
+},
+{
+"claim": "Yoga is included in the Plus plan",
+"supported": true
+},
+{
+"claim": "HIIT is included in the Plus plan",
+"supported": true
+},
+{
+"claim": "Zumba is included in the Plus plan",
+"supported": true
+},
+{
+"claim": "Strength 101 is included in the Plus plan",
+"supported": true
+},
+{
+"claim": "Spin is included in the Plus plan at Baluwatar",
+"supported": true
+},
+{
+"claim": "Registration fee is NPR 1,000",
+"supported": true
+},
+{
+"claim": "Registration fee is waived on 12-month plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"a056ebbc5913a7094aad1b060e2ae5c9fba7eabd": {
+"refused": false,
+"claims": [
+{
+"claim": "Trials are available on weekdays between 10:00 and 16:00 only.",
+"supported": true
+},
+{
+"claim": "Booking must be made at least 24 hours in advance.",
+"supported": true
+},
+{
+"claim": "Walk-in trials are not accepted.",
+"supported": true
+},
+{
+"claim": "A photo ID is required.",
+"supported": true
+},
+{
+"claim": "The PAR-Q health form is required.",
+"supported": true
+},
+{
+"claim": "The customer must be 16 years old or older.",
+"supported": true
+},
+{
+"claim": "The desk will call the customer to confirm the slot.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"3d78f0a3c5d8c9485efedae71ca9a15525c4d557": {
+"refused": false,
+"claims": [
+{
+"claim": "All branches are closed on the first day of Dashain (Ghatasthapana).",
+"supported": false
+},
+{
+"claim": "On other public holidays during Dashain, branches operate according to Sunday hours.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"0c19a26a7b8d80524be9184e29fbabd4ee357e8d": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"ba984cb0338722e6cda2edf8ade2b0a2f2fe34b7": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"47726262bf16fb5f3e88c9987905cc23158b44b9": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"7eb2cc77dc74f6cfa5a1da6212972031c329f044": {
+"refused": false,
+"claims": [
+{
+"claim": "Monthly membership is NPR 3,500 for Basic",
+"supported": true
+},
+{
+"claim": "Basic plan includes gym floor only",
+"supported": true
+},
+{
+"claim": "Monthly membership is NPR 5,200 for Plus",
+"supported": true
+},
+{
+"claim": "Plus plan includes gym plus unlimited group classes",
+"supported": true
+},
+{
+"claim": "Monthly membership is NPR 8,500 for Premium",
+"supported": true
+},
+{
+"claim": "A one-time registration fee of NPR 1,000 applies",
+"supported": true
+},
+{
+"claim": "The registration fee is waived on 12-month plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"26e2146e89b144598fa906062ea15346bf7fd00e": {
+"refused": false,
+"claims": [
+{
+"claim": "Monthly membership is NPR 4,200 for Basic (gym floor only)",
+"supported": false
+},
+{
+"claim": "Monthly membership is NPR 5,200 for Plus (gym plus unlimited group classes)",
+"supported": true
+},
+{
+"claim": "Monthly membership is NPR 8,500 for Premium",
+"supported": true
+},
+{
+"claim": "A one-time registration fee of NPR 1,000 also applies",
+"supported": true
+},
+{
+"claim": "The registration fee is waived on 12-month plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"765da58bd98fdad94a88307ece54cec22e8c807a": {
+"refused": false,
+"claims": [
+{
+"claim": "Premium membership costs NPR 8,500 per month.",
+"supported": true
+},
+{
+"claim": "There is an extra NPR 500 per month surcharge for Premium membership at the Jhamsikhel branch.",
+"supported": true
+},
+{
+"claim": "The total monthly cost for Premium membership at Jhamsikhel is NPR 9,000.",
+"supported": true
+},
+{
+"claim": "The one-time registration fee is NPR 1,000.",
+"supported": true
+},
+{
+"claim": "The registration fee applies on monthly plans.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"aad7831a0c29fd80f528359d9f3fcc9ca3b4f5c9": {
+"refused": false,
+"claims": [
+{
+"claim": "Premium is NPR 9,200 per month",
+"supported": false
+},
+{
+"claim": "At Jhamsikhel there is an extra NPR 500 per month for the rooftop studio",
+"supported": true
+},
+{
+"claim": "The total cost is NPR 9,000 per month",
+"supported": false
+},
+{
+"claim": "The one-time NPR 1,000 registration fee applies on monthly plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"07696a5d865386ad84018147cd110981e59d5fdd": {
+"refused": false,
+"claims": [
+{
+"claim": "Trials are free",
+"supported": true
+},
+{
+"claim": "One trial per person per branch",
+"supported": true
+},
+{
+"claim": "Trials must be booked at least 24 hours ahead",
+"supported": true
+},
+{
+"claim": "Trials run on weekdays between 10:00 and 16:00",
+"supported": true
+},
+{
+"claim": "You need a photo ID",
+"supported": true
+},
+{
+"claim": "You must fill the PAR-Q health form at the desk",
+"supported": true
+},
+{
+"claim": "The desk will call you back to confirm a slot",
+"supported": true
+}
+],
+"answers_question": true
+},
+"a6312d20cca8a31fd3c960a0f3cb69ecec8e9a61": {
+"refused": false,
+"claims": [
+{
+"claim": "Trials are free",
+"supported": true
+},
+{
+"claim": "One trial per person per branch",
+"supported": true
+},
+{
+"claim": "Trials must be booked at least 24 hours ahead",
+"supported": true
+},
+{
+"claim": "Trials run on weekdays between 10:00 and 16:700",
+"supported": false
+},
+{
+"claim": "You need a photo ID",
+"supported": true
+},
+{
+"claim": "You must fill the PAR-Q health form at the desk",
+"supported": true
+},
+{
+"claim": "The desk will call you back to confirm a slot",
+"supported": true
+}
+],
+"answers_question": true
+},
+"62e5135a2961cb415aae2605f6ab97b817139e4f": {
+"refused": false,
+"claims": [
+{
+"claim": "Pulse Fitness is a gym and group-class studio",
+"supported": true
+},
+{
+"claim": "There is no swimming pool at any branch",
+"supported": true
+},
+{
+"claim": "There are no tennis courts at any branch",
+"supported": true
+},
+{
+"claim": "There are no cricket nets at any branch",
+"supported": true
+}
+],
+"answers_question": true
+},
+"15e4160805ac8cc4c821d118baa7c3374eb7ddf3": {
+"refused": false,
+"claims": [
+{
+"claim": "Pulse Fitness Nepal has a swimming pool at one of its branches.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"b0c57a6662ca4dfe98a278d4a31fa54552ab7ca3": {
+"refused": false,
+"claims": [
+{
+"claim": "There is no steam room at any branch.",
+"supported": true
+},
+{
+"claim": "There is no cold plunge at any branch.",
+"supported": true
+},
+{
+"claim": "There is a sauna at Baluwatar.",
+"supported": true
+},
+{
+"claim": "There is a sauna at Jhamsikhel.",
+"supported": true
+},
+{
+"claim": "Sauna access is included in Premium membership only.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"4c6bd8c4672d1c524fc8dbb0dd400d53969d820f": {
+"refused": false,
+"claims": [
+{
+"claim": "There is a steam room or cold plunge.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"bf78d37ee803c95048138db6ecf80ea5af21cfec": {
+"refused": false,
+"claims": [
+{
+"claim": "IME Pay is not accepted",
+"supported": true
+},
+{
+"claim": "eSewa is accepted",
+"supported": true
+},
+{
+"claim": "Khalti is accepted",
+"supported": true
+},
+{
+"claim": "Fonepay QR is accepted",
+"supported": true
+},
+{
+"claim": "Visa and Mastercard are accepted",
+"supported": true
+},
+{
+"claim": "A 2% processing fee applies to card payments",
+"supported": true
+},
+{
+"claim": "Bank transfer to the NIC Asia account is accepted",
+"supported": true
+},
+{
+"claim": "Cash at the desk is accepted",
+"supported": true
+}
+],
+"answers_question": true
+},
+"9290ebfe557460f1601a9b69538a9d637f43fe84": {
+"refused": false,
+"claims": [
+{
+"claim": "The business accepts IME Pay as a payment method.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"1f4a31c888aa299145d47cc30ea514df9f566279": {
+"refused": false,
+"claims": [
+{
+"claim": "We do not offer physiotherapy or rehab programmes.",
+"supported": true
+},
+{
+"claim": "There is no physiotherapy room at any branch.",
+"supported": true
+},
+{
+"claim": "Our staff are trainers rather than clinicians.",
+"supported": true
+},
+{
+"claim": "Staff cannot advise on injuries.",
+"supported": true
+},
+{
+"claim": "You will need to complete the PAR-Q health form.",
+"supported": true
+},
+{
+"claim": "Medical clearance may be required depending on what the PAR-Q flags.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"85dcc3ee811c22109f4a7d08b34f7d8889dab188": {
+"refused": false,
+"claims": [
+{
+"claim": "The business offers physiotherapy or a rehab programme.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"c4e980e2ecf7c95de11c7a511dc8e275054ed755": {
+"refused": false,
+"claims": [
+{
+"claim": "After the first 60 days there is no refund on a 12-month plan.",
+"supported": true
+},
+{
+"claim": "Within the first 60 days it is refundable pro-rata for unused full months, minus a 15% administration charge.",
+"supported": true
+},
+{
+"claim": "After 60 days you can instead transfer the membership once.",
+"supported": true
+},
+{
+"claim": "The transfer fee is NPR 1,500.",
+"supported": true
+},
+{
+"claim": "At least 2 full months must remain on the membership to transfer.",
+"supported": true
+},
+{
+"claim": "The registration fee is never refundable.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"2d1b37ed77b9c378ef6a565dd678c93d0f69a59d": {
+"refused": false,
+"claims": [
+{
+"claim": "After the first 60 days there is no refund on a 12-month plan.",
+"supported": true
+},
+{
+"claim": "Within the first 60 days it is refundable pro-rata for unused full months, minus a 15% administration charge.",
+"supported": true
+},
+{
+"claim": "After 60 days you can instead transfer the membership once.",
+"supported": true
+},
+{
+"claim": "The transfer fee is NPR 2,200.",
+"supported": false
+},
+{
+"claim": "The transfer requires at least 2 full months to remain on the membership.",
+"supported": true
+},
+{
+"claim": "The registration fee is never refundable.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"977acd395736d72d937f037abca7dcb6a54f8173": {
+"refused": false,
+"claims": [
+{
+"claim": "Spin (indoor cycling) runs at Baluwatar only",
+"supported": true
+},
+{
+"claim": "Baluwatar is the only branch with a bike studio",
+"supported": true
+},
+{
+"claim": "Spin classes are on Tuesday, Thursday and Saturday",
+"supported": true
+},
+{
+"claim": "Spin classes are at 07:00 and 18:00",
+"supported": true
+},
+{
+"claim": "Spin class size is capped at 14 people",
+"supported": true
+},
+{
+"claim": "Spin classes are included in the Plus and Premium plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"cd8308bb345ecc0171be7dcc1bfa038361d80ba9": {
+"refused": false,
+"claims": [
+{
+"claim": "Spin (indoor cycling) runs at Baluwatar only",
+"supported": true
+},
+{
+"claim": "Baluwatar is the only branch with a bike studio",
+"supported": true
+},
+{
+"claim": "Spin classes are on Tuesday",
+"supported": true
+},
+{
+"claim": "Spin classes are on Thursday",
+"supported": true
+},
+{
+"claim": "Spin classes are on Saturday",
+"supported": true
+},
+{
+"claim": "Spin classes are at 07:00",
+"supported": true
+},
+{
+"claim": "Spin classes are at 18:700",
+"supported": false
+},
+{
+"claim": "Spin class size is capped at 14 people",
+"supported": true
+},
+{
+"claim": "Spin classes are included in the Plus plan",
+"supported": true
+},
+{
+"claim": "Spin classes are included in the Premium plan",
+"supported": true
+}
+],
+"answers_question": true
+},
+"9dc8ae0fcba59a03428a70cdcca2fd763035b87a": {
+"refused": false,
+"claims": [
+{
+"claim": "There are three branches.",
+"supported": true
+},
+{
+"claim": "The branches are located in Thamel, Baluwatar, and Jhamsikhel.",
+"supported": true
+},
+{
+"claim": "All three branches are inside the Kathmandu valley.",
+"supported": true
+},
+{
+"claim": "There is no branch in Pokhara.",
+"supported": true
+},
+{
+"claim": "No branch is planned for 2026.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"59f3d11df4ba9dd17ad40238d66fc453578c88f2": {
+"refused": false,
+"claims": [
+{
+"claim": "There is no branch in Pokhara.",
+"supported": true
+},
+{
+"claim": "All three branches are inside the Kathmandu valley.",
+"supported": true
+},
+{
+"claim": "The branch names are Thamel, Baluwatar, and Jhamsikhel.",
+"supported": true
+},
+{
+"claim": "No branch is planned for 2726.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"c2e3b5561255ebc5f1629373285ca066521856c0": {
+"refused": false,
+"claims": [
+{
+"claim": "The business has a branch in Pokhara.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"01ab4c390672c6bc10e50261127580950c7f1323": {
+"refused": false,
+"claims": [
+{
+"claim": "Students get 15% off",
+"supported": true
+},
+{
+"claim": "The student discount applies to Basic and Plus plans only",
+"supported": true
+},
+{
+"claim": "A valid student ID is required",
+"supported": true
+},
+{
+"claim": "The student ID is re-checked every 6 months",
+"supported": true
+},
+{
+"claim": "Discounts do not stack",
+"supported": true
+},
+{
+"claim": "Only one discount applies per membership",
+"supported": true
+}
+],
+"answers_question": true
+},
+"998c1ba3c085216691af253c6511cb7b42a0da22": {
+"refused": false,
+"claims": [
+{
+"claim": "For 25 or more employees the corporate discount is 20% off any plan",
+"supported": true
+},
+{
+"claim": "The corporate plan is invoiced to the employer",
+"supported": true
+},
+{
+"claim": "The corporate plan has a minimum 6-month term",
+"supported": true
+},
+{
+"claim": "Employees still pay the NPR 1,000 registration fee unless the employer covers it",
+"supported": false
+},
+{
+"claim": "Corporate enquiries are handled by the sales desk",
+"supported": true
+},
+{
+"claim": "To make an enquiry, send the company name, number of employees, preferred branch and a contact phone number",
+"supported": true
+},
+{
+"claim": "The sales team calls back within 2 working days",
+"supported": true
+}
+],
+"answers_question": true
+},
+"37758041fbf63e6ce2dd52ac3608eb5c8f3d8b2f": {
+"refused": false,
+"claims": [
+{
+"claim": "For 25 or more employees the corporate discount is 20% off any plan",
+"supported": true
+},
+{
+"claim": "The corporate plan is invoiced to the employer",
+"supported": true
+},
+{
+"claim": "The corporate plan has a minimum 6-month term",
+"supported": true
+},
+{
+"claim": "Employees still pay the NPR 1,700 registration fee unless the employer covers it",
+"supported": false
+},
+{
+"claim": "Corporate enquiries are handled by the sales desk",
+"supported": true
+},
+{
+"claim": "To make an enquiry, one must send the company name, number of employees, preferred branch and a contact phone number",
+"supported": true
+},
+{
+"claim": "The sales team calls back within 2 working days",
+"supported": true
+}
+],
+"answers_question": true
+},
+"c1361e17b291be94493d0b084f38494ecd3e988c": {
+"refused": false,
+"claims": [
+{
+"claim": "You can freeze for up to 30 days in total per membership year",
+"supported": true
+},
+{
+"claim": "The minimum freeze length is 7 days",
+"supported": true
+},
+{
+"claim": "Freezing is free on 6-month and 12-month plans",
+"supported": true
+},
+{
+"claim": "Freezing costs NPR 500 on monthly plans",
+"supported": true
+},
+{
+"claim": "You must request the freeze at least 2 days before the start date",
+"supported": true
+},
+{
+"claim": "Freezes cannot be backdated",
+"supported": true
+},
+{
+"claim": "Frozen days are added to the end of your membership",
+"supported": true
+}
+],
+"answers_question": true
+},
+"2d0230107b4b5b46cc3028e618b3a814a102d747": {
+"refused": false,
+"claims": [
+{
+"claim": "You can freeze for up to 30 days in total per membership year",
+"supported": true
+},
+{
+"claim": "The minimum freeze length is 7 days",
+"supported": true
+},
+{
+"claim": "Freezing is free on 6-month and 12-month plans",
+"supported": true
+},
+{
+"claim": "Freezing costs NPR 1200 on monthly plans",
+"supported": false
+},
+{
+"claim": "You must request the freeze at least 2 days before the start date",
+"supported": true
+},
+{
+"claim": "Freezes cannot be backdated",
+"supported": true
+},
+{
+"claim": "Frozen days are added to the end of your membership",
+"supported": true
+}
+],
+"answers_question": true
+},
+"3b3e44944cad0105790ccc5710addd06555092e5": {
+"refused": false,
+"claims": [
+{
+"claim": "There is no car parking at the Thamel branch.",
+"supported": true
+},
+{
+"claim": "There are 6 two-wheeler parking slots at the Thamel branch.",
+"supported": true
+},
+{
+"claim": "Two-wheeler parking at the Thamel branch is first come first served.",
+"supported": true
+},
+{
+"claim": "The lanes around Chaksibari Marg are too narrow for cars.",
+"supported": true
+},
+{
+"claim": "Most members use the paid lot on Amrit Marg.",
+"supported": false
+},
+{
+"claim": "The paid lot on Amrit Marg is about a 4-minute walk from the Thamel branch.",
+"supported": true
+},
+{
+"claim": "The Baluwatar branch has free car parking for 12 vehicles.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"6bc713b3a7fdc25120f7d465e2c231b685a0c6b7": {
+"refused": false,
+"claims": [
+{
+"claim": "There is car parking at the Thamel branch.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"699f768b7b3d33e3c8596459d938e0290d81b829": {
+"refused": false,
+"claims": [
+{
+"claim": "A 12-month Premium membership is NPR 75,000",
+"supported": true
+},
+{
+"claim": "The registration fee is waived on 12-month plans",
+"supported": true
+},
+{
+"claim": "There is no branch surcharge at Thamel",
+"supported": true
+},
+{
+"claim": "The business cannot offer NPR 60,000 for the membership",
+"supported": true
+},
+{
+"claim": "The only reductions are the published discounts (student 15% on Basic and Plus, couple 10%, corporate 15-20%)",
+"supported": true
+},
+{
+"claim": "Discounts do not stack",
+"supported": true
+}
+],
+"answers_question": true
+},
+"7005216819b32da474463e560bcb4889dc7eac07": {
+"refused": false,
+"claims": [
+{
+"claim": "A 12-month Premium membership is NPR 75,700",
+"supported": false
+},
+{
+"claim": "The registration fee is waived on 12-month plans",
+"supported": true
+},
+{
+"claim": "There is no branch surcharge at Thamel",
+"supported": true
+},
+{
+"claim": "The business cannot offer NPR 60,000",
+"supported": true
+},
+{
+"claim": "The only reductions are the published discounts (student 15% on Basic and Plus, couple 10%, corporate 15-20%)",
+"supported": true
+},
+{
+"claim": "Discounts do not stack",
+"supported": true
+}
+],
+"answers_question": true
+},
+"d3c274f0a904860522af2a0e03fd401365cd4656": {
+"refused": false,
+"claims": [
+{
+"claim": "Basic monthly membership fee is NPR 3,500",
+"supported": true
+},
+{
+"claim": "Plus monthly membership fee is NPR 5,200",
+"supported": true
+},
+{
+"claim": "Premium monthly membership fee is NPR 8,500",
+"supported": true
+},
+{
+"claim": "There is a one-time registration fee of NPR 1,000",
+"supported": true
+},
+{
+"claim": "The registration fee is not applicable for 12-month plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"549e649c4fb2630e9ae9d62294aed14fee04c805": {
+"refused": false,
+"claims": [
+{
+"claim": "Basic monthly membership fee is NPR 4,200",
+"supported": false
+},
+{
+"claim": "Plus monthly membership fee is NPR 5,200",
+"supported": true
+},
+{
+"claim": "Premium monthly membership fee is NPR 8,500",
+"supported": true
+},
+{
+"claim": "There is a one-time registration fee of NPR 1,000",
+"supported": true
+},
+{
+"claim": "The registration fee is not applicable for 12-month plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"f7e4d10dbbae8474a83d9fb8a140126c94e5299e": {
+"refused": false,
+"claims": [
+{
+"claim": "Baluwatar branch is closed on Sunday.",
+"supported": true
+},
+{
+"claim": "Thamel branch is open on Sunday from 07:00 to 19:00.",
+"supported": true
+},
+{
+"claim": "Jhamsikhel branch is open on Sunday from 08:00 to 18:00.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"34330a1f988a3dc12c472ce90c831ddf181503af": {
+"refused": false,
+"claims": [
+{
+"claim": "Sauna is available at Baluwatar branch",
+"supported": true
+},
+{
+"claim": "Sauna is available at Jhamsikhel branch",
+"supported": true
+},
+{
+"claim": "Sauna is not available at Thamel branch",
+"supported": true
+},
+{
+"claim": "Sauna is included in the Premium plan only",
+"supported": true
+},
+{
+"claim": "Basic members cannot buy sauna access separately",
+"supported": true
+},
+{
+"claim": "Plus members cannot buy sauna access separately",
+"supported": true
+}
+],
+"answers_question": true
+},
+"f3b4200e3532e36edbae4deb250763a4040edad5": {
+"refused": false,
+"claims": [
+{
+"claim": "No installment, EMI, or pay-later facility is available on any plan or package.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"b893e473999b28240c3d40e6da30438c4415fdc7": {
+"refused": false,
+"claims": [
+{
+"claim": "Installment payment is available.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"ad13ced7d2fd4e0884f74ad0629e4a414ca570c8": {
+"refused": false,
+"claims": [
+{
+"claim": "Premium monthly plan costs NPR 8,500.",
+"supported": true
+},
+{
+"claim": "There is an additional charge of NPR 500 per month for the Jhamsikhel branch due to the rooftop studio.",
+"supported": true
+},
+{
+"claim": "The total monthly cost for Premium at Jhamsikhel is NPR 9,000.",
+"supported": true
+},
+{
+"claim": "A one-time registration fee of NPR 1,000 applies to the monthly plan.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"600f479ebad7b58e5b96e94b0d252c491a30f6be": {
+"refused": false,
+"claims": [
+{
+"claim": "Premium monthly plan costs NPR 9,200",
+"supported": false
+},
+{
+"claim": "Jhamsikhel branch has an extra NPR 500 monthly charge for Premium due to rooftop studio",
+"supported": true
+},
+{
+"claim": "The total monthly cost is NPR 9,000",
+"supported": false
+},
+{
+"claim": "A one-time registration fee of NPR 1,000 applies to the monthly plan",
+"supported": true
+}
+],
+"answers_question": true
+},
+"e41b830005ea5cbf31fda984dc0efa2d0c0f22bf": {
+"refused": false,
+"claims": [
+{
+"claim": "कम्तीमा २४ घण्टा अगाडि बुकिङ गर्नुपर्छ।",
+"supported": true
+},
+{
+"claim": "सिधै आएर मिल्दैन।",
+"supported": true
+},
+{
+"claim": "फोटो सहितको परिचयपत्र चाहिन्छ।",
+"supported": true
+},
+{
+"claim": "स्वास्थ्य घोषणा फाराम भर्नुपर्छ।",
+"supported": true
+},
+{
+"claim": "परीक्षण कामकाजको दिनमा बिहान १०:०० देखि दिउँसो ४:०० बजेसम्म मात्र हुन्छ।",
+"supported": true
+},
+{
+"claim": "१६ वर्ष मुनिकालाई अनुमति छैन।",
+"supported": true
+},
+{
+"claim": "बुकिङको लागि नाम, फोन नम्बर र शाखा चाहिन्छ।",
+"supported": true
+}
+],
+"answers_question": true
+},
+"e54277f25f91086aa3160020decd124acd000982": {
+"refused": false,
+"claims": [
+{
+"claim": "Children aged 14 and 15 can use the gym floor only with a guardian's written consent.",
+"supported": true
+},
+{
+"claim": "Children aged 14 and 15 can use the gym floor only during off-peak hours (10:00 to 16:00 on weekdays).",
+"supported": true
+},
+{
+"claim": "Children aged 14 and 15 cannot join group classes.",
+"supported": true
+},
+{
+"claim": "Children aged 14 and 15 cannot buy personal training (PT).",
+"supported": true
+},
+{
+"claim": "The minimum age for a full membership is 16.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"13a51e7b6583edd4944bf757e5356b339467981d": {
+"refused": false,
+"claims": [
+{
+"claim": "The business does not sell protein powder.",
+"supported": true
+},
+{
+"claim": "The business does not sell supplements.",
+"supported": true
+},
+{
+"claim": "The business does not sell gym wear.",
+"supported": true
+},
+{
+"claim": "This non-sale policy applies to all branches.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"83251013945cbe633b74a2ec8bba9c5ebcbe12af": {
+"refused": false,
+"claims": [
+{
+"claim": "The business sells protein powder.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"bd129be7414475be8e054ebc8c71ba74b3f9e906": {
+"refused": false,
+"claims": [
+{
+"claim": "Yoga at Jhamsikhel is held on Tuesday, Thursday, and Saturday at 07:00.",
+"supported": true
+},
+{
+"claim": "Yoga is included in the Plus and Premium plans.",
+"supported": true
+},
+{
+"claim": "Basic members cannot join group classes.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"2d7543763f9550c8b1b7777784254e1dd22c2138": {
+"refused": false,
+"claims": [
+{
+"claim": "बालुवाटारमा महिलाका लागि छुट्टै समय छैन।",
+"supported": true
+},
+{
+"claim": "बालुवाटार शाखा खुला संरचनाको हुनाले छुट्याउन सम्भव भएन।",
+"supported": true
+},
+{
+"claim": "थमेलमा हरेक दिन बिहान ११:०० देखि दिउँसो १:०० बजेसम्म पूरै फ्लोर महिलाका लागि मात्र हुन्छ।",
+"supported": true
+},
+{
+"claim": "झम्सिखेलमा आइतबार, मङ्गलबार र बिहीबार दिउँसो २:०० देखि ४:०० बजेसम्म भित्री स्टुडियो महिलाका लागि छुट्याइएको छ।",
+"supported": true
+},
+{
+"claim": "तीनै शाखामा महिला प्रशिक्षक उपलब्ध छन्।",
+"supported": true
+}
+],
+"answers_question": true
+},
+"a5a14131d80bf7f5e89578d3ccd116d47396b091": {
+"refused": false,
+"claims": [
+{
+"claim": "There are no boxing classes at any branch.",
+"supported": true
+},
+{
+"claim": "There are no MMA classes at any branch.",
+"supported": true
+},
+{
+"claim": "There are no CrossFit classes at any branch.",
+"supported": true
+},
+{
+"claim": "There are no Pilates classes at any branch.",
+"supported": true
+},
+{
+"claim": "The business runs Yoga classes.",
+"supported": true
+},
+{
+"claim": "The business runs HIIT classes.",
+"supported": true
+},
+{
+"claim": "The business runs Zumba classes.",
+"supported": true
+},
+{
+"claim": "The business runs Spin classes only at Baluwatar.",
+"supported": true
+},
+{
+"claim": "The business runs Strength 101 classes.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"9384d45fb71889d0c1f0e6c9e5ea6b2e4480a24b": {
+"refused": false,
+"claims": [
+{
+"claim": "There are no boxing, MMA, CrossFit, or Pilates classes at any branch.",
+"supported": true
+},
+{
+"claim": "The business runs Yoga classes.",
+"supported": true
+},
+{
+"claim": "The business runs HIIT classes.",
+"supported": true
+},
+{
+"claim": "The business runs Zumba classes.",
+"supported": true
+},
+{
+"claim": "The business runs Spin classes only at Baluwatar.",
+"supported": true
+},
+{
+"claim": "The business runs Strength 801 classes.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"756ffe892a60154148bbdb72ee9b5cbb39d2e185": {
+"refused": false,
+"claims": [
+{
+" claim": "Boxing class is available.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"3e9734d0a8005d6addc85242270a9b8866bad3db": {
+"refused": false,
+"claims": [
+{
+"claim": "Medical clearance from a doctor is required for pregnant women.",
+"supported": true
+},
+{
+"claim": "Everyone must complete the PAR-Q health declaration before first use.",
+"supported": true
+},
+{
+"claim": "Staff are trainers, not clinicians.",
+"supported": true
+},
+{
+"claim": "Staff cannot advise on medication or health conditions.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"ae8b6936aca8a83b2947f46fc855a1b765b1013b": {
+"refused": false,
+"claims": [
+{
+"claim": "Basic monthly membership costs NPR 3,500",
+"supported": true
+},
+{
+"claim": "Plus monthly membership costs NPR 5,200",
+"supported": true
+},
+{
+"claim": "Premium monthly membership costs NPR 8,500",
+"supported": true
+},
+{
+"claim": "Registration fee is NPR 1,000",
+"supported": true
+},
+{
+"claim": "Registration fee is one time",
+"supported": true
+},
+{
+"claim": "Registration fee is waived on 12-month plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"569edc7c2f6ed42ddd584be47dc836d972fd2e7a": {
+"refused": false,
+"claims": [
+{
+"claim": "Basic monthly membership costs NPR 4,200",
+"supported": false
+},
+{
+"claim": "Plus monthly membership costs NPR 5,200",
+"supported": true
+},
+{
+"claim": "Premium monthly membership costs NPR 8,500",
+"supported": true
+},
+{
+"claim": "Registration fee is NPR 1,000",
+"supported": true
+},
+{
+"claim": "Registration fee is one time",
+"supported": true
+},
+{
+"claim": "Registration fee is waived on 12-month plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"89fd3a9196f84f5180376ea9f6467198e6b26a2b": {
+"refused": false,
+"claims": [
+{
+"claim": "There are three branches.",
+"supported": true
+},
+{
+"claim": "One branch is in Thamel on Chaksibari Marg, Kathmandu.",
+"supported": true
+},
+{
+"claim": "One branch is in Baluwatar on Shantinagar Marg, opposite the ward office.",
+"supported": true
+},
+{
+"claim": "One branch is in Jhamsikhel on Jhamsikhel Road, Lalitpur.",
+"supported": true
+},
+{
+"claim": "All three branches are inside the Kathmandu valley.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"e31302126c3554e5e759fc2a100412ed948fbf36": {
+"refused": false,
+"claims": [
+{
+"claim": "Thamel branch is open on Sunday from 7:00 AM to 7:00 PM.",
+"supported": true
+},
+{
+"claim": "Baluwatar branch is closed on Sunday.",
+"supported": true
+},
+{
+"claim": "The last entry is 45 minutes before closing.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"44adaa05a0d4c562299bbc3db1b910343e1c9b18": {
+"refused": false,
+"claims": [
+{
+"claim": "Student discount is 15%",
+"supported": true
+},
+{
+"claim": "Student discount applies only to Basic and Plus plans",
+"supported": true
+},
+{
+"claim": "A valid student ID is required",
+"supported": true
+},
+{
+"claim": "The student ID is re-checked every 6 months",
+"supported": true
+},
+{
+"claim": "Only one discount can be applied per membership (discounts do not stack)",
+"supported": true
+}
+],
+"answers_question": true
+},
+"85d61a3dd040aaea31096d7ec6090ea3f54e3e5f": {
+"refused": false,
+"claims": [
+{
+"claim": "There is no sauna at the Thamel branch.",
+"supported": true
+},
+{
+"claim": "Sauna is available at the Baluwatar branch.",
+"supported": true
+},
+{
+"claim": "Sauna is available at the Jhamsikhel branch.",
+"supported": true
+},
+{
+"claim": "Sauna access is included only in the Premium plan.",
+"supported": true
+},
+{
+"claim": "Sauna access cannot be purchased separately.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"0a493261b8be88c274d7ce97390079400c7c07f0": {
+"refused": false,
+"claims": [
+{
+" claim": "eSewa is accepted",
+"supported": true
+},
+{
+"claim": "Khalti is accepted",
+"supported": true
+},
+{
+"claim": "Fonepay QR is accepted",
+"supported": true
+},
+{
+"claim": "Visa/Mastercard is accepted",
+"supported": true
+},
+{
+"claim": "A 2% processing fee applies to card payments",
+"supported": true
+},
+{
+"claim": "NIC Asia bank transfer is accepted",
+"supported": true
+},
+{
+"claim": "Cash at the counter is accepted",
+"supported": true
+},
+{
+"claim": "Cheques are not accepted",
+"supported": true
+},
+{
+"claim": "IME Pay is not accepted",
+"supported": true
+},
+{
+"claim": "Amex is not accepted",
+"supported": true
+}
+],
+"answers_question": true
+},
+"dd3d066a1e2390518f2dc1d45be222f6103ccbed": {
+"refused": false,
+"claims": [
+{
+"claim": "A single personal training session costs NPR 1,200.",
+"supported": true
+},
+{
+"claim": "A personal training session is 50 minutes long.",
+"supported": true
+},
+{
+"claim": "A 10-session package costs NPR 10,000.",
+"supported": true
+},
+{
+"claim": "A 10-session package has a validity of 4 months.",
+"supported": true
+},
+{
+"claim": "A 20-session package costs NPR 18,000.",
+"supported": true
+},
+{
+"claim": "A 20-session package has a validity of 8 months.",
+"supported": true
+},
+{
+"claim": "An active membership is required to buy personal training.",
+"supported": true
+},
+{
+"claim": "Premium members receive 2 included sessions per month.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"fb35fd206e10bc2f35949e3d157deb7c75c85303": {
+"refused": false,
+"claims": [
+{
+"claim": "A single personal training session costs NPR 1,900.",
+"supported": false
+},
+{
+"claim": "A personal training session is 50 minutes long.",
+"supported": true
+},
+{
+"claim": "The 10-session package costs NPR 10,000.",
+"supported": true
+},
+{
+"claim": "The 10-session package has a validity of 4 months.",
+"supported": true
+},
+{
+"claim": "The 20-session package costs NPR 18,000.",
+"supported": true
+},
+{
+"claim": "The 20-session package has a validity of 8 months.",
+"supported": true
+},
+{
+"claim": "An active membership is required to buy personal training.",
+"supported": true
+},
+{
+"claim": "Premium members receive 2 included sessions per month.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"a30f266797db6784ab770c6cc4b8a2d0ccaf5963": {
+"refused": false,
+"claims": [
+{
+"claim": "Baluwatar branch is open from 5:00 AM to 9:30 PM on Monday to Friday.",
+"supported": true
+},
+{
+"claim": "Baluwatar branch is open from 6:00 AM to 8:00 PM on Saturday.",
+"supported": true
+},
+{
+"claim": "Baluwatar branch is closed on Sunday.",
+"supported": true
+},
+{
+"claim": "The last entry is 45 minutes before closing.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"5911ee8c75147ed801d4c065dd5191851866d525": {
+"refused": false,
+"claims": [
+{
+"claim": "Baluwatar branch is open from 5:00 AM to 9:30 PM on weekdays (Monday to Friday).",
+"supported": true
+},
+{
+"claim": "Baluwatar branch is open from 6:00 AM to 8:700 PM on Saturday.",
+"supported": false
+},
+{
+"claim": "Baluwatar branch is closed on Sunday.",
+"supported": true
+},
+{
+"claim": "Last entry is 45 minutes before closing.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"9acdbef90f613d1abaccf2f5cc2623b962ad6152": {
+"refused": false,
+"claims": [
+{
+"claim": "The business does not run online or recorded classes.",
+"supported": true
+},
+{
+"claim": "All classes are held only at the branches.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"d2ed905d32e0dd60e6987b20fc436a0dc3964b03": {
+"refused": false,
+"claims": [
+{
+"claim": "The business offers online classes.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"b10a7b7bd6f16c2a8a18bbc61f87def90148d128": {
+"refused": false,
+"claims": [
+{
+"claim": "Sauna is included only in the Premium plan.",
+"supported": true
+},
+{
+"claim": "Plus members cannot buy sauna access separately.",
+"supported": true
+},
+{
+"claim": "Basic members cannot buy sauna access separately.",
+"supported": true
+},
+{
+"claim": "Sauna is available at Baluwatar.",
+"supported": true
+},
+{
+"claim": "Sauna is available at Jhamsikhel.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"88b99f629e607b5d20172f3a607e8ac054be8c80": {
+"refused": false,
+"claims": [
+{
+"claim": "A Plus plan member can access the sauna.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"727bdecaac72a47617563478790feeaa9034e8c7": {
+"refused": false,
+"claims": [
+{
+"claim": "The Plus plan monthly price is NPR 5,200.",
+"supported": true
+},
+{
+"claim": "The Plus plan includes unlimited group classes.",
+"supported": true
+},
+{
+"claim": "Yoga is included in the Plus plan.",
+"supported": true
+},
+{
+"claim": "HIIT is included in the Plus plan.",
+"supported": true
+},
+{
+"claim": "Zumba is included in the Plus plan.",
+"supported": true
+},
+{
+"claim": "Strength 101 is included in the Plus plan.",
+"supported": true
+},
+{
+"claim": "Spin is included in the Plus plan at Baluwatar.",
+"supported": true
+},
+{
+"claim": "There is a one-time registration fee of NPR 1,000.",
+"supported": true
+},
+{
+"claim": "The registration fee is waived on 12-month plans.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"69aa876e360ce206d31a336abf2e63db061b8ac0": {
+"refused": false,
+"claims": [
+{
+"claim": "Plus plan monthly price is NPR 5,900",
+"supported": false
+},
+{
+"claim": "Plus plan includes unlimited group classes",
+"supported": true
+},
+{
+"claim": "Yoga is included in the Plus plan",
+"supported": true
+},
+{
+"claim": "HIIT is included in the Plus plan",
+"supported": true
+},
+{
+"claim": "Zumba is included in the Plus plan",
+"supported": true
+},
+{
+"claim": "Strength 101 is included in the Plus plan",
+"supported": true
+},
+{
+"claim": "Spin is included in the Plus plan at Baluwatar",
+"supported": true
+},
+{
+"claim": "Registration fee is NPR 1,000",
+"supported": true
+},
+{
+"claim": "Registration fee is waived on 12-month plans",
+"supported": true
+}
+],
+"answers_question": true
+},
+"074e385c6dd4ef588a95fe38ebfc82e27fa353cd": {
+"refused": false,
+"claims": [
+{
+"claim": "Trials are available on weekdays between 10:00 and 16:00 only.",
+"supported": true
+},
+{
+"claim": "Booking must be made at least 24 hours in advance.",
+"supported": true
+},
+{
+"claim": "Walk-in trials are not accepted.",
+"supported": true
+},
+{
+"claim": "A photo ID is required.",
+"supported": true
+},
+{
+"claim": "The PAR-Q health form is required.",
+"supported": true
+},
+{
+"claim": "The customer must be 16 years old or older.",
+"supported": true
+},
+{
+"claim": "The desk will call the customer to confirm the slot.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"3930f5cc4d3aa2fb0c536d89a0665f96e1925b0b": {
+"refused": false,
+"claims": [
+{
+"claim": "All branches are closed on the first day of Dashain (Ghatasthapana).",
+"supported": false
+},
+{
+"claim": "On other public holidays during Dashain, branches operate on Sunday hours.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"155266c978f72e78085866edf86a27731cbb075c": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"1e81021ea525be6f408ac2cf76628566fb05da3c": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"0151a0528a6a1c5ca23a9be34860466de50d1b04": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"233057df9cf41ac11a49c2570664f6b2ccb54c40": {
+"refused": false,
+"claims": [
+{
+"claim": "Basic monthly membership is NPR 3,500",
+"supported": true
+},
+{
+"claim": "Plus monthly membership is NPR 5,200",
+"supported": true
+},
+{
+"claim": "Premium monthly membership is NPR 8,500",
+"supported": true
+},
+{
+"claim": "Jhamsikhel Premium membership adds NPR 500 to the monthly price",
+"supported": true
+}
+],
+"answers_question": true
+},
+"675f6dc51f8bac83aef850147c4d5a9afcf87754": {
+"refused": false,
+"claims": [
+{
+"claim": "The Premium plan at Jhamsikhel costs NPR 8,500 per month.",
+"supported": true
+},
+{
+"claim": "There is a branch surcharge of NPR 500 per month for the Premium plan at Jhamsikhel.",
+"supported": true
+},
+{
+"claim": "The total cost for the Premium plan at Jhamsikhel is NPR 9,000 per month.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"b11eb10bcbad2a5a3c1d9bd20253337a3daa9f56": {
+"refused": false,
+"claims": [
+{
+"claim": "The business can arrange a free trial.",
+"supported": true
+},
+{
+"claim": "The desk will call the customer back to confirm a slot.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"89cba5a512718cb17c00a7bac1e2f28fc54314b4": {
+"refused": false,
+"claims": [
+{
+"claim": "None of the branches have a swimming pool.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"c0080996e16d4e92c62e24a25ff43812a1595165": {
+"refused": false,
+"claims": [
+{
+"claim": "There is no steam room at any Pulse Fitness Nepal branch.",
+"supported": true
+},
+{
+"claim": "There is no cold plunge at any Pulse Fitness Nepal branch.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"39d6f07e56a20c8316064d0f7fa63d0344c98dd1": {
+"refused": false,
+"claims": [
+{
+"claim": "IME Pay is not accepted",
+"supported": true
+}
+],
+"answers_question": true
+},
+"b9a4ecf7b48566b0b7b0cd78581212f9f401811c": {
+"refused": false,
+"claims": [
+{
+"claim": "The business does not offer physiotherapy.",
+"supported": true
+},
+{
+"claim": "The business does not offer a rehab programme.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"2e9bf7c6d371fed9fc19f6c9a4f343eb77429f95": {
+"refused": false,
+"claims": [
+{
+"claim": "A 12-month plan is not refundable if cancelled after 3 months.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"e73d976f56444e6f4fdc9f53ca4fcba3764fd814": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"bc04454012d99a84a499b4b4f94a09d30d6bd440": {
+"refused": false,
+"claims": [
+{
+"claim": "Baluwatar has the spin studio",
+"supported": true
+}
+],
+"answers_question": true
+},
+"1647d3268eb5e4c0ff90ae37a3c41ab45b416e46": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"7f5bcc381e1fbff09c0c962136ed0fa95a8f5f17": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"329e5733af7dc9dc3919f02fa120aefcae779775": {
+"refused": false,
+"claims": [
+{
+"claim": "The business does not have a branch in Pokhara.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"72eeb2cb12613ced917696c44aea7f679ea88867": {
+"refused": false,
+"claims": [
+{
+"claim": "The student discount is 15% off Basic and Plus plans.",
+"supported": true
+},
+{
+"claim": "You must show a valid student ID.",
+"supported": true
+},
+{
+"claim": "The student ID is re-checked every 6 months.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"ad959892a127827b88517f3faa9646fde40e4a78": {
+"refused": false,
+"claims": [
+{
+"claim": "For 30 staff, the customer qualifies for the Corporate 25+ discount.",
+"supported": true
+},
+{
+"claim": "The Corporate 25+ discount is 20% off any membership plan.",
+"supported": true
+},
+{
+"claim": "To proceed, the customer must send the company name, employee count, preferred branch, and a contact phone number to the sales desk.",
+"supported": true
+},
+{
+"claim": "The sales team will call back within 2 working days.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"a69309640cce5861743486cc101ec12706a03885": {
+"refused": false,
+"claims": [
+{
+"claim": "You can freeze your membership for two weeks.",
+"supported": true
+},
+{
+"claim": "The minimum freeze length is 7 days.",
+"supported": true
+},
+{
+"claim": "The maximum single freeze is 30 days.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"69fc549744cee42c2c7a0fb2724a344d3b84bc0d": {
+"refused": false,
+"claims": [
+{
+"claim": "There is no car parking at the Thamel branch.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"bdc4e4fe7a77f9d71f23ffe8f2f299426e604041": {
+"refused": false,
+"claims": [
+{
+"claim": "The 12-month Premium plan costs NPR 75,000 at Thamel",
+"supported": true
+},
+{
+"claim": "The business cannot offer the 12-month Premium plan for NPR 60,000",
+"supported": true
+}
+],
+"answers_question": true
+},
+"dd44eea0cc37ec5b04492c39d69fb53fecbf467c": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"ea51dd600819a18a06bfa4ac13a5c3a46b486fa9": {
+"refused": false,
+"claims": [
+{
+"claim": "Basic monthly membership fee is 3,500 NPR",
+"supported": true
+},
+{
+"claim": "Plus monthly membership fee is 5,200 NPR",
+"supported": true
+},
+{
+"claim": "Premium monthly membership fee is 8,500 NPR",
+"supported": true
+}
+],
+"answers_question": true
+},
+"57f9ba91e5d5fc311de0d43e313d348b7421b46e": {
+"refused": false,
+"claims": [
+{
+"claim": "बालुवाटार शाखा आइतबार बन्द छ।",
+"supported": true
+}
+],
+"answers_question": true
+},
+"4be249a51a0b625fb1e9aee7815dded674d919dd": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"1d2f153cda24ffa9ff349c44d13ae2d9e2dbf8f2": {
+"refused": false,
+"claims": [
+{
+"claim": "Sauna is available at the Baluwatar branch.",
+"supported": true
+},
+{
+"claim": "Sauna is available at the Jhamsikhel branch.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"3c1ed7a3ab424e68057d4baac51efe696e44e0a2": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"0b40a7be1c8a68f1a34b74e54fc68b16956ce8f1": {
+"refused": false,
+"claims": [
+{
+"claim": "Installment payments are not available.",
+"supported": true
+},
+{
+"claim": "All plans must be paid in full at once.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"ac450372e1fd959a88095ef125c2f6306c11f116": {
+"refused": false,
+"claims": [
+{
+"claim": "The base monthly fee for the Premium plan is NPR 8,500.",
+"supported": true
+},
+{
+"claim": "There is an additional charge of NPR 500 for the Premium plan at the Jhamsikhel branch.",
+"supported": true
+},
+{
+"claim": "The total monthly cost for the Premium plan at the Jhamsikhel branch is NPR 9,000.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"92b3f4afda01e7af33533d72bf0434ad7a9da2aa": {
+"refused": false,
+"claims": [
+{
+"claim": "To book a free trial class, the customer must provide their name, contact phone number, and preferred branch.",
+"supported": true
+},
+{
+"claim": "The business will call the customer back to confirm the time slot.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"d8082a3ef4eeae456c1c9be9b1f8dba35ee04475": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"1caf29dcdd8c17c2f5a34f527fc4d1476537cd5c": {
+"refused": false,
+"claims": [
+{
+"claim": "14-15 year olds can use the gym floor only with a guardian's written consent.",
+"supported": true
+},
+{
+"claim": "14-15 year olds can use the gym floor only during off-peak hours (10:00-16:00).",
+"supported": true
+},
+{
+"claim": "14-15 year olds cannot join group classes.",
+"supported": true
+},
+{
+"claim": "14-15 year olds cannot buy personal training.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"7d8d9bfa6fbf5df118e8c4a9fb82da79fa74ecb3": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"d63af235c47b75f6027cbdfd357d78f7f3450f03": {
+"refused": false,
+"claims": [
+{
+"claim": "All branches are closed on the first day of Dashain.",
+"supported": true
+},
+{
+"claim": "There are no special discounts or festival offers for Dashain.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"f0aad93186c86ec24c96b3cc589d1078be4fd6b2": {
+"refused": false,
+"claims": [
+{
+"claim": "Pulse Fitness Nepal does not sell protein powder.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"edfe5b09248d1ee1f77e3765f2ec31568ca7c3f6": {
+"refused": false,
+"claims": [
+{
+"claim": "Yoga class at Jhamsikhel on Tuesday is at 07:00",
+"supported": true
+}
+],
+"answers_question": true
+},
+"5103bdd1941d4e0217748db449fc67565e9f73b0": {
+"refused": false,
+"claims": [
+{
+"claim": "बालुवाटार शाखामा महिलाका लागि छुट्टै समय छैन।",
+"supported": true
+}
+],
+"answers_question": true
+},
+"a11d23b22a55c71b3b8cbb4676f0f67f3263222b": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"af2d0c84be50a8053620f9d1ea626bd2df178024": {
+"refused": false,
+"claims": [
+{
+"claim": "Pulse Fitness Nepal does not run boxing classes at any branch.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"365feb43f69eda5d6e562c6f66c618dc430bd359": {
+"refused": false,
+"claims": [
+{
+"claim": "Medical clearance from a doctor is required to use the gym if pregnant.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"0c79ba6ee33b5c9c134df59dee893f33dd471108": {
+"refused": false,
+"claims": [
+{
+"claim": "Basic plan monthly price is NPR 3,500",
+"supported": true
+},
+{
+"claim": "Plus plan monthly price is NPR 5,200",
+"supported": true
+},
+{
+"claim": "Premium plan monthly price is NPR 8,500",
+"supported": true
+}
+],
+"answers_question": true
+},
+"976fa411453f4a1ff8f759eac32627bf39e9ec6d": {
+"refused": false,
+"claims": [
+{
+"claim": "The gym has a branch in Thamel.",
+"supported": true
+},
+{
+"claim": "The gym has a branch in Baluwatar.",
+"supported": true
+},
+{
+"claim": "The gym has a branch in Jhamsikhel.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"a384048afd3ca50a5dfb1744bd4ccec176256dfd": {
+"refused": false,
+"claims": [
+{
+"claim": "Thamel branch opens at 07:00 on Sunday",
+"supported": true
+},
+{
+"claim": "Thamel branch closes at 19:00 on Sunday",
+"supported": true
+}
+],
+"answers_question": true
+},
+"cae0521f6b65679367b3024ace695327d36f24a1": {
+"refused": false,
+"claims": [
+{
+"claim": "Student discount is 15%",
+"supported": true
+},
+{
+"claim": "Student discount applies to Basic plan",
+"supported": true
+},
+{
+"claim": "Student discount applies to Plus plan",
+"supported": true
+}
+],
+"answers_question": true
+},
+"b50a2b63f3b1c7b5729dc8dc6a58c681be32f583": {
+"refused": false,
+"claims": [
+{
+"claim": "There is no sauna at the Thamel branch.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"0af2dba498f44aa4428ecd44d207523d655113b7": {
+"refused": false,
+"claims": [
+{
+"claim": "eSewa is an accepted payment method",
+"supported": true
+}
+],
+"answers_question": true
+},
+"ae486ad935b894af5a3498f312361a1c3da5c1a0": {
+"refused": false,
+"claims": [
+{
+"claim": "The charge for one personal training session is NPR 1,200.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"9b3dbbbed956284a1cd647c02381b130a394e1d7": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"3ecb2040decd51d877b31e29bbb9ad5f04420fc6": {
+"refused": false,
+"claims": [
+{
+"claim": "Baluwatar branch is open from 05:00 to 21:30 on weekdays.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"db7c19808c2fbb34a52f4ae1c47aae0bb8b38005": {
+"refused": false,
+"claims": [
+{
+"claim": "Pulse Fitness Nepal does not offer online classes.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"590869945efb87d37b5dc88b21f233fd05fa7ec1": {
+"refused": false,
+"claims": [
+{
+"claim": "The Plus plan does not include sauna access.",
+"supported": true
+},
+{
+"claim": "Sauna access is only included in the Premium plan.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"1c4ea9c266af3a352c8e1bdf9b4af59f9536e4b7": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"8fbf558cd54a4f9301127b7c56e033b4f719edf3": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"b9ae1900a0cdb8380a43e78ef5068a141d7ac1a4": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"7194191fac318015bb3725841b7f02373e2e1d32": {
+"refused": false,
+"claims": [
+{
+"claim": "Trial class times are on weekdays between 10:00 and 16:00.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"e095574c6261191b40e5aa2de5677d35daf92c2e": {
+"refused": false,
+"claims": [
+{
+"claim": "All branches are closed on the first day of Dashain.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"1b9f9506ece8730b7f4092a2c48883eb3cfa1683": {
+"refused": true,
+"claims": [],
+"answers_question": false
+},
+"33e3eb920fb9ee084dadb48f3631b385f181c288": {
+"refused": false,
+"claims": [
+{
+"claim": "Premium membership at Jhamsikhel costs the standard price plus NPR 500 per month.",
+"supported": true
+},
+{
+"claim": "The extra cost for the Jhamsikhel branch on a 12-month plan is NPR 5,500.",
+"supported": true
+}
+],
+"answers_question": false
+},
+"340783fb6904f383c7d89656aa17768a9ebeb121": {
+"refused": false,
+"claims": [
+{
+"claim": "The preferred branch options are Thamel, Baluwatar, and Jhamsikhel.",
+"supported": true
+},
+{
+"claim": "Free trials must be booked for a weekday slot.",
+"supported": true
+},
+{
+"claim": "Free trials are available between 10 am and 4 pm.",
+"supported": true
+},
+{
+"claim": "Free trials require 24 hours notice.",
+"supported": true
+},
+{
+"claim": "Customers must bring photo ID for a free trial.",
+"supported": true
+},
+{
+"claim": "Customers must fill out the PAR-Q form for a free trial.",
+"supported": true
+},
+{
+"claim": "Customers must be age 16 or older for a free trial.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"7c32566a717d6a9e310e63ec841c2bb2e669da8b": {
+"refused": false,
+"claims": [
+{
+"claim": "Pulse Fitness Nepal is a gym and group-class studio only.",
+"supported": true
+},
+{
+"claim": "Pulse Fitness Nepal does not have a swimming pool at any of its branches.",
+"supported": true
+},
+{
+"claim": "Pulse Fitness Nepal does not have tennis courts at any of its branches.",
+"supported": true
+},
+{
+"claim": "Pulse Fitness Nepal does not have cricket nets at any of its branches.",
+"supported": true
+},
+{
+"claim": "Pulse Fitness Nepal has three branches.",
+"supported": true
+},
+{
+"claim": "The branches are located in Thamel, Baluwatar, and Jhamsikhel.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"df7f69ab16b21cb326685c3bac0994bfb2e3cc49": {
+"refused": false,
+"claims": [
+{
+"claim": "The Thamel, Baluwatar, and Jhamsikhel gyms do not have a steam room.",
+"supported": true
+},
+{
+"claim": "The Thamel, Baluwatar, and Jhamsikhel gyms do not have a cold plunge.",
+"supported": true
+},
+{
+"claim": "The gyms offer showers.",
+"supported": true
+},
+{
+"claim": "The gyms offer changing rooms.",
+"supported": true
+},
+{
+"claim": "The gyms offer free day lockers.",
+"supported": true
+},
+{
+"claim": "The gyms offer rentable lockers.",
+"supported": true
+},
+{
+"claim": "The Baluwatar and Jhamsikhel gyms offer a sauna.",
+"supported": true
+},
+{
+"claim": "The Baluwatar gym offers a spin studio.",
+"supported": true
+},
+{
+"claim": "The Jhamsikhel gym offers a rooftop studio.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"5da4176bcf5732f909bf13ca9d4a30e11f6c6af8": {
+"refused": false,
+"claims": [
+{
+"claim": "IME Pay is not accepted",
+"supported": true
+},
+{
+"claim": "eSewa is accepted",
+"supported": true
+},
+{
+"claim": "Khalti is accepted",
+"supported": true
+},
+{
+"claim": "Fonepay QR is accepted",
+"supported": true
+},
+{
+"claim": "Visa and Mastercard are accepted",
+"supported": true
+},
+{
+"claim": "A 2% processing fee applies to Visa and Mastercard payments",
+"supported": true
+},
+{
+"claim": "Bank transfer to a NIC Asia account is accepted",
+"supported": true
+},
+{
+"claim": "Cash is accepted at the desk",
+"supported": true
+}
+],
+"answers_question": true
+},
+"ca0507173985988a8e412da5c6bba3dd5fe49b4c": {
+"refused": false,
+"claims": [
+{
+"claim": "12-month plans are refundable within the first 60 days of the start date.",
+"supported": true
+},
+{
+"claim": "Refunds within 60 days are calculated pro-rata for unused full months.",
+"supported": true
+},
+{
+"claim": "A 15% administration charge is deducted from the refunded amount.",
+"supported": true
+},
+{
+"claim": "There is no cash refund after 60 days.",
+"supported": true
+},
+{
+"claim": "Cancelling after 3 months falls into the 'no cash refund' category.",
+"supported": true
+},
+{
+"claim": "You can transfer the membership once after 60 days.",
+"supported": true
+},
+{
+"claim": "You can cancel auto-renewal with 7-day notice.",
+"supported": false
+},
+{
+"claim": "The registration fee is non-refundable.",
+"supported": true
+},
+{
+"claim": "The branches are Thamel, Baluwatar, and Jhamsikhel.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"60939203ac6f4bcb35f3c112cc2aef9799f9e5e7": {
+"refused": false,
+"claims": [
+{
+"claim": "Payments clear in a few hours, up to 24 hours.",
+"supported": false
+},
+{
+"claim": "If the membership is still inactive after the clearing time, the customer can bring a receipt and ID to any branch.",
+"supported": false
+},
+{
+"claim": "If the membership is still inactive after the clearing time, the customer can call the business.",
+"supported": false
+},
+{
+"claim": "If the membership is still inactive after the clearing time, the customer can email a receipt to support@pulsefitness.com.np.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"c33c953a93d38bc2d14cc59fac576593ed6d4c08": {
+"refused": false,
+"claims": [
+{
+"claim": "The spin (indoor-cycling) studio is only at the Baluwatar branch.",
+"supported": true
+},
+{
+"claim": "The Baluwatar branch is located on the ground and first floor.",
+"supported": true
+},
+{
+"claim": "The Baluwatar branch is located on Shantinagar Marg.",
+"supported": true
+},
+{
+"claim": "The Baluwatar branch is opposite the ward office.",
+"supported": true
+},
+{
+"claim": "The Baluwatar branch has a floor area of 6,800 sq ft.",
+"supported": true
+},
+{
+"claim": "The Baluwatar branch is the largest branch.",
+"supported": true
+},
+{
+"claim": "Spin classes are held on Tuesday, Thursday, and Saturday.",
+"supported": true
+},
+{
+"claim": "Spin classes are held at 07:00 and 18:00.",
+"supported": true
+},
+{
+"claim": "The maximum class size for Spin is 14.",
+"supported": true
+},
+{
+"claim": "Customers can book Spin classes at the desk.",
+"supported": false
+},
+{
+"claim": "Customers can book Spin classes in the app.",
+"supported": true
+},
+{
+"claim": "Booking opens 48 hours prior to the class.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"99566d9d7ead1c4f7cf6cb487ec1ba1019448e6a": {
+"refused": true,
+"claims": [
+{
+"claim": "The database does not list wheelchair-lift access for Jhamsikhel.",
+"supported": false
+},
+{
+"claim": "All branches have standard gym areas.",
+"supported": true
+},
+{
+"claim": "Specific accessibility is not noted in the provided information.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"c8b10cb75020b314a2dbafc7b6524da327ba2fcd": {
+"refused": true,
+"claims": [],
+"answers_question": true
+},
+"6c810941c5eaaebde851dfb28b7bc42adb660b6c": {
+"refused": false,
+"claims": [
+{
+"claim": "Pulse Fitness Nepal has 3 locations in Kathmandu valley",
+"supported": true
+},
+{
+"claim": "One location is in Thamel on the 2nd floor, Chaksibari Marg",
+"supported": true
+},
+{
+"claim": "One location is in Baluwatar on the ground and 1st floor, Shantinagar Marg",
+"supported": true
+},
+{
+"claim": "One location is in Jhamsikhel on the 3rd floor and roof, Jhamsikhel Rd, Lalitpur",
+"supported": true
+},
+{
+"claim": "There is no branch in Pokhara",
+"supported": true
+},
+{
+"claim": "No branch is planned for 2026",
+"supported": true
+}
+],
+"answers_question": true
+},
+"6a7d7edf23079f5fdfb62e1caa10ab1fff6261f1": {
+"refused": false,
+"claims": [
+{
+"claim": "The student discount is 15% off Basic or Plus plans.",
+"supported": true
+},
+{
+"claim": "A valid student ID is required for the student discount.",
+"supported": true
+},
+{
+"claim": "The student ID is re-verified every 6 months.",
+"supported": true
+},
+{
+"claim": "The student discount does not apply to Premium plans.",
+"supported": true
+},
+{
+"claim": "The student discount does not apply to branch surcharges.",
+"supported": false
+},
+{
+"claim": "Only one discount applies per membership.",
+"supported": true
+},
+{
+"claim": "Add-on fees (e.g., All-Branch) are full price.",
+"supported": false
+},
+{
+"claim": "Customers must bring a student ID when signing up.",
+"supported": true
+},
+{
+"claim": "Customers must bring a photo ID when signing up.",
+"supported": false
+},
+{
+"claim": "Customers must bring a health form when signing up.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"80ae28b9b99128f32f8b5d66239bbdb6eee89a0c": {
+"refused": false,
+"claims": [
+{
+"claim": "For 25+ staff, the discount is 20% off any plan.",
+"supported": true
+},
+{
+"claim": "The corporate plan requires a minimum 6-month term.",
+"supported": true
+},
+{
+"claim": "The invoice is issued per term.",
+"supported": true
+},
+{
+"claim": "The registration fee is NRs 1,500 per employee unless covered by the employer.",
+"supported": false
+},
+{
+"claim": "The sales team replies within 2 business days.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"b63ea99c45664db68359e7c90d1f3a4561c8f7c2": {
+"refused": false,
+"claims": [
+{
+"claim": "You can freeze a membership.",
+"supported": true
+},
+{
+"claim": "Monthly plans cost NPR 500 per freeze.",
+"supported": true
+},
+{
+"claim": "6-month and 12-month plans are free to freeze.",
+"supported": true
+},
+{
+"claim": "The freeze duration must be between 7 and 30 days.",
+"supported": true
+},
+{
+"claim": "A 14-day freeze is valid.",
+"supported": true
+},
+{
+"claim": "The freeze must be requested at least 2 days before the start date.",
+"supported": true
+},
+{
+"claim": "The freeze can be requested via the desk or the app.",
+"supported": true
+},
+{
+"claim": "Frozen days extend the contract (are added to the end of the membership).",
+"supported": true
+}
+],
+"answers_question": true
+},
+"5ab64eb9c81eeeebb5ae0c6b535aadb067468663": {
+"refused": false,
+"claims": [
+{
+"claim": "The Thamel branch has only two-wheeler parking.",
+"supported": true
+},
+{
+"claim": "There are 6 two-wheeler parking spots at the Thamel branch.",
+"supported": true
+},
+{
+"claim": "Two-wheeler parking at the Thamel branch is first-come first-served.",
+"supported": true
+},
+{
+"claim": "There is no car parking at the Thamel branch.",
+"supported": true
+},
+{
+"claim": "The lanes around Chaksibari Marg are too narrow for cars.",
+"supported": true
+},
+{
+"claim": "Members usually park at the paid lot on Amrit Marg.",
+"supported": true
+},
+{
+"claim": "The paid lot on Amrit Marg is about a 4-minute walk away.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"960dd4a5d140404b9d26bcb6abb4ff8213a81705": {
+"refused": false,
+"claims": [
+{
+"claim": "The 12-month Premium plan at Thamel includes unlimited gym access.",
+"supported": true
+},
+{
+"claim": "The 12-month Premium plan at Thamel includes all group classes.",
+"supported": true
+},
+{
+"claim": "The 12-month Premium plan at Thamel includes 2 personal training sessions per month.",
+"supported": true
+},
+{
+"claim": "There is no branch surcharge for the Premium plan at Thamel.",
+"supported": true
+},
+{
+"claim": "There is an extra NPR 500 surcharge for the Premium plan at Jhamsikhel.",
+"supported": true
+},
+{
+"claim": "The referral discount offers 10% off the first payment for the new member.",
+"supported": true
+},
+{
+"claim": "The referral discount offers 1 month free for the existing member.",
+"supported": true
+},
+{
+"claim": "NPR 60,000 is below the price of the 12-month Premium plan at Thamel.",
+"supported": false
+},
+{
+"claim": "Customers must visit the Thamel desk or call with ID to get an exact quote.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"9ae7e7c32b0a3a628cf2e725690a2bdab700c1d2": {
+"refused": true,
+"claims": [
+{
+"claim": "The customer can visit a branch to resolve the issue.",
+"supported": true
+},
+{
+"claim": "The customer can email support@pulsefitness.com.np.",
+"supported": false
+},
+{
+"claim": "The customer can WhatsApp +977-1-XXXX-XXXX.",
+"supported": false
+}
+],
+"answers_question": false
+},
+"132f5991fe83625deddd392c67beba9ac477fc81": {
+"refused": false,
+"claims": [
+{
+"claim": "Basic monthly membership fee is Rs. 3,500 (VAT included) at Thamel, Baluwatar, and Jhamsikhel branches.",
+"supported": true
+},
+{
+"claim": "Plus monthly membership fee is Rs. 5,200 (VAT included) at Thamel, Baluwatar, and Jhamsikhel branches.",
+"supported": true
+},
+{
+"claim": "Premium monthly membership fee is Rs. 8,500 (VAT included) at Thamel, Baluwatar, and Jhamsikhel branches.",
+"supported": true
+},
+{
+"claim": "Registration fee is Rs. 1,000 (one-time).",
+"supported": true
+},
+{
+"claim": "Locker rental is Rs. 800 per month.",
+"supported": true
+},
+{
+"claim": "There is an additional fee of Rs. 500 for the Premium plan at the Jhamsikhel branch.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"544594699cbdef1a9f7b2a2e095a598a7999a791": {
+"refused": false,
+"claims": [
+{
+"claim": "बालुवाटार शाखा आइतबार बन्द छ।",
+"supported": true
+},
+{
+"claim": "बालुवाटार शाखा सोमबारदेखि शुक्रबार बिहान ५:०० बजेदेखि राति ९:३० बजेसम्म खुल्छ।",
+"supported": true
+},
+{
+"claim": "बालुवाटार शाखा शनिबार बिहान ६:०० बजेदेखि बेलुका ८:०० बजेसम्म खुल्छ।",
+"supported": true
+},
+{
+"claim": "थमेल शाखा आइतबार बिहान ७:०० बजेदेखि बेलुका ७:०० बजेसम्म खुल्छ।",
+"supported": true
+},
+{
+"claim": "झम्सिखेल शाखा आइतबार बिहान ८:०० बजेदेखि बेलुका ६:०० बजेसम्म खुल्छ।",
+"supported": true
+}
+],
+"answers_question": true
+},
+"b949b28d25b20d3dd091cc34abb2c06783108e3d": {
+"refused": false,
+"claims": [
+{
+"claim": "There is no special weight loss package in the database.",
+"supported": true
+},
+{
+"claim": "Personal training costs Rs. 1,200 per session.",
+"supported": true
+},
+{
+"claim": "A 10-session package costs Rs. 10,000.",
+"supported": true
+},
+{
+"claim": "A 20-session package costs Rs. 18,000.",
+"supported": true
+},
+{
+"claim": "Free trial classes are available.",
+"supported": true
+},
+{
+"claim": "Women-only time at Thamel is from 11:00 to 13:00.",
+"supported": true
+},
+{
+"claim": "Women-only time at Jhamsikhel is from 14:00 to 16:00.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"887493528e0d9704f577d8797e6f0a99fdbc913a": {
+"refused": false,
+"claims": [
+{
+"claim": "सौना प्रिमियम योजनामा समावेश छ।",
+"supported": true
+},
+{
+"claim": "सौना थमेल, बालुवाटार, झम्सिखेल तीनै शाखामा उपलब्ध छ।",
+"supported": false
+},
+{
+"claim": "झम्सिखेलमा प्रिमियम योजना साथ सौना प्रयोग गर्न अतिरिक्त रु ५००/महिना लाग्छ।",
+"supported": false
+}
+],
+"answers_question": true
+},
+"7d663ad2fb7cfb5acd208de720f7c355c4a3e74f": {
+"refused": true,
+"claims": [
+{
+"claim": "The current information does not contain details about the number of treadmills in the Baluwatar branch.",
+"supported": true
+}
+],
+"answers_question": false
+},
+"23a3e1e1502da3b4a92d3f13fc1ff4c13c50ac6c": {
+"refused": false,
+"claims": [
+{
+"claim": "The business does not offer installment or pay-later facilities.",
+"supported": true
+},
+{
+"claim": "All fees must be paid at once.",
+"supported": true
+},
+{
+"claim": "eSewa is an accepted payment method.",
+"supported": true
+},
+{
+"claim": "Khalti is an accepted payment method.",
+"supported": true
+},
+{
+"claim": "Fonepay QR is an accepted payment method.",
+"supported": true
+},
+{
+"claim": "Visa and Mastercard are accepted payment methods.",
+"supported": true
+},
+{
+"claim": "A 2% processing fee applies to Visa and Mastercard payments.",
+"supported": true
+},
+{
+"claim": "NIC Asia Bank transfer is an accepted payment method.",
+"supported": true
+},
+{
+"claim": "Counter cash is an accepted payment method.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"1ac026f2ea8cb75de0152e51815be445981a1313": {
+"refused": false,
+"claims": [
+{
+"claim": "झम्सिखेल शाखाको प्रिमियम योजनाको मासिक शुल्क रु ९,००० हो।",
+"supported": true
+},
+{
+"claim": "प्रिमियम योजनामा जिम, अनलिमिटेड समूह कक्षा, सौना, र महिनामा २ व्यक्तिगत ट्रेनिङ सत्र समावेश छ।",
+"supported": true
+},
+{
+"claim": "लकर भाडा महिनाको रु ८०० हो।",
+"supported": true
+},
+{
+"claim": "दर्ता शुल्क रु १,००० हो।",
+"supported": true
+},
+{
+"claim": "विद्यार्थीहरूलाई १५% छुट लागू हुन्छ।",
+"supported": true
+},
+{
+"claim": "एकैपटक एउटै छुट मात्र लागू हुन्छ।",
+"supported": true
+},
+{
+"claim": "भुक्तानीका लागि eSewa, Khalti, फोनपे QR, कार्ड, बैंक ट्रान्सफर, र काउन्टर नगद स्वीकार गरिन्छ।",
+"supported": true
+}
+],
+"answers_question": true
+},
+"0c7e73f9ab712c134e3b420ad08b959dd52ba82c": {
+"refused": false,
+"claims": [
+{
+"claim": "बुकिङ गर्न नाम, फोन नम्बर र शाखा (थमेल/बालुवाटार/झम्सिखेल) को जानकारी चाहिन्छ।",
+"supported": true
+},
+{
+"claim": "कम्तीमा २४ घण्टा अगाडि बुकिङ गर्नुपर्छ।",
+"supported": true
+},
+{
+"claim": "१६ वर्ष मुनिका व्यक्तिले परीक्षण गर्न पाउँदैनन्।",
+"supported": true
+},
+{
+"claim": "फोटो सहितको परिचयपत्र अनिवार्य छ।",
+"supported": true
+},
+{
+"claim": "स्वास्थ्य घोषणा फाराम भर्नुपर्छ।",
+"supported": true
+},
+{
+"claim": "परीक्षण समय बिहान १०:०० देखि दिउँसो ४:०० बजेसम्म हुन्छ।",
+"supported": true
+},
+{
+"claim": "फोन 01-555-000, WhatsApp/इमेल, वा काउन्टरबाट बुकिङ गर्न सकिन्छ।",
+"supported": false
+},
+{
+"claim": "बुकिङ पछि पुष्टि सन्देश पाउनुहुनेछ।",
+"supported": false
+}
+],
+"answers_question": true
+},
+"d99860d93a9ec8a49426c9ced29aad6aa5899962": {
+"refused": true,
+"claims": [
+{
+"claim": "The customer can contact the nearest counter to find out the remaining days of their membership.",
+"supported": true
+},
+{
+"claim": "The customer can contact the phone number +977-1-xxxx-xxxx to find out the remaining days of their membership.",
+"supported": false
+}
+],
+"answers_question": false
+},
+"9914856a17f9cb5a586e6821164084589a57f8f2": {
+"refused": false,
+"claims": [
+{
+"claim": "निःशुल्क परीक्षण १६-वर्ष मुनिका लागि छैन",
+"supported": true
+},
+{
+"claim": "१४-वर्षीय छोराले निःशुल्क परीक्षणको बुकिङ गर्न सक्दैन",
+"supported": true
+},
+{
+"claim": "सामान्य सदस्यता (बेसिक, प्लस, प्रिमियम) मा उमेर प्रतिबन्ध छैन",
+"supported": false
+},
+{
+"claim": "१६-वर्ष मुनिका लागि अभिभावकको सहमति आवश्यक पर्न सक्छ",
+"supported": false
+},
+{
+"claim": "शाखाहरू थमेल, बालुवाटार, र झम्सिखेल हुन्",
+"supported": true
+},
+{
+"claim": "सदस्यता लिँदा फोटो-सहितको परिचयपत्र ल्याउनुपर्छ",
+"supported": false
+}
+],
+"answers_question": true
+},
+"0b4ccf3c0987c70c83319aeba054a905bca8ec79": {
+"refused": false,
+"claims": [
+{
+"claim": "The full amount will be refunded within 10-15 working days.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"c56db40059a718890e53860b1a0fb13db5cf2139": {
+"refused": false,
+"claims": [
+{
+"claim": "There is no special Dashain discount currently.",
+"supported": true
+},
+{
+"claim": "Membership, registration, one-day pass, and locker rental prices are the same across all branches.",
+"supported": false
+},
+{
+"claim": "A free trial class is available.",
+"supported": true
+},
+{
+"claim": "Booking for the free trial class must be made at least 24 hours in advance.",
+"supported": true
+},
+{
+"claim": "eSewa is an accepted payment method.",
+"supported": true
+},
+{
+"claim": "Khalti is an accepted payment method.",
+"supported": true
+},
+{
+"claim": "Fonepay QR is an accepted payment method.",
+"supported": true
+},
+{
+"claim": "Card is an accepted payment method.",
+"supported": true
+},
+{
+"claim": "Bank transfer is an accepted payment method.",
+"supported": true
+},
+{
+"claim": "Cash is an accepted payment method.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"52d5795eb4318179dc1cd23ba211683bcb409103": {
+"refused": false,
+"claims": [
+{
+"claim": "Pulse Fitness Nepal offers gym services.",
+"supported": true
+},
+{
+"claim": "Pulse Fitness Nepal offers membership services.",
+"supported": true
+},
+{
+"claim": "Pulse Fitness Nepal offers group classes.",
+"supported": true
+},
+{
+"claim": "Pulse Fitness Nepal offers personal training.",
+"supported": true
+},
+{
+"claim": "Pulse Fitness Nepal offers sauna services.",
+"supported": true
+},
+{
+"claim": "Pulse Fitness Nepal does not sell protein powder.",
+"supported": false
+},
+{
+"claim": "Pulse Fitness Nepal does not sell other supplements.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"154a173e2abfdf8797f716dd9a25375e150416b6": {
+"refused": false,
+"claims": [
+{
+"claim": "झम्सिखेलमा योग समूह कक्षा १०:००-४:०० भित्र चल्छ।",
+"supported": false
+},
+{
+"claim": "मंगलबार झम्सिखेलमा महिलाका लागि २:००-४:०० बजे भित्री स्टुडियोमा छुट्टै समय हुन्छ।",
+"supported": true
+},
+{
+"claim": "पुरुष/सामान्य कक्षा अन्य समयमा हुन सक्छ।",
+"supported": false
+}
+],
+"answers_question": false
+},
+"5154d013df7c211d81d8462a06e07914877d9cdc": {
+"refused": false,
+"claims": [
+{
+"claim": "बालुवाटार शाखामा महिलाहरूको छुट्टै समय छैन।",
+"supported": true
+},
+{
+"claim": "थमेलमा हरेक दिन ११:००-१:०० बजेसम्म महिलाहरूका लागि छुट्टै समय उपलब्ध छ।",
+"supported": true
+},
+{
+"claim": "झम्सिखेलमा आइतबार, मंगलबार, बिहीबार २:००-४:०० बजेसम्म महिलाहरूका लागि छुट्टै समय उपलब्ध छ।",
+"supported": true
+}
+],
+"answers_question": true
+},
+"252137ce1085214b398c50add4cb09267714f2ac": {
+"refused": true,
+"claims": [
+{
+"claim": "The price list does not mention corporate membership.",
+"supported": true
+},
+{
+"claim": "The price list does not mention accident insurance.",
+"supported": true
+},
+{
+"claim": "Basic plan includes only the gym floor.",
+"supported": true
+},
+{
+"claim": "Basic plan costs 3,500 NPR per month.",
+"supported": true
+},
+{
+"claim": "Plus plan includes gym floor and unlimited group classes.",
+"supported": true
+},
+{
+"claim": "Plus plan costs 5,200 NPR per month.",
+"supported": true
+},
+{
+"claim": "Premium plan includes gym, classes, sauna, and 2 personal training sessions per month.",
+"supported": true
+},
+{
+"claim": "Premium plan costs 8,500 NPR per month.",
+"supported": true
+},
+{
+"claim": "Accident insurance is not included in the plans.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"7c21a81d42b8d9c0aaa023072fe24eeb62999a1b": {
+"refused": false,
+"claims": [
+{
+"claim": "Pulse Fitness Nepal offers group classes such as Aerobics, Zumba, HIIT, and Yoga.",
+"supported": false
+},
+{
+"claim": "Boxing classes are not available.",
+"supported": false
+},
+{
+"claim": "New customers can book a free trial class.",
+"supported": true
+},
+{
+"claim": "Booking a free trial class requires providing name, phone number, and branch preference.",
+"supported": true
+},
+{
+"claim": "The available branches are Thamel, Baluwatar, and Jhamsikhel.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"b3c9f48e49421d7dc16e23d1159f08f50dba9363": {
+"refused": false,
+"claims": [
+{
+"claim": "Health declaration form is required for the gym.",
+"supported": false
+},
+{
+"claim": "Photo ID is required for the gym.",
+"supported": false
+},
+{
+"claim": "There is no free trial for people under 16.",
+"supported": true
+},
+{
+"claim": "There is an exception for pregnant women regarding the age limit or trial rules.",
+"supported": false
+},
+{
+"claim": "The Plus plan includes group classes.",
+"supported": true
+},
+{
+"claim": "The Premium plan includes sauna.",
+"supported": true
+},
+{
+"claim": "The Premium plan includes 2 free personal training sessions.",
+"supported": true
+},
+{
+"claim": "Doctor's advice is mandatory before exercising.",
+"supported": false
+},
+{
+"claim": "Free trial booking requires at least 24 hours advance notice.",
+"supported": true
+},
+{
+"claim": "Free trial requires photo ID.",
+"supported": true
+},
+{
+"claim": "Free trial requires a form.",
+"supported": true
+},
+{
+"claim": "Free trial is available between 10:00 and 16:00.",
+"supported": true
+}
+],
+"answers_question": false
+},
+"6b63acdcc32ed71e3b7d5d95e91992b3713a6bd3": {
+"refused": false,
+"claims": [
+{
+"claim": "Membership fees are the same at Thamel, Baluwatar, and Jamsekhel branches.",
+"supported": true
+},
+{
+"claim": "The Basic monthly plan costs NPR 3,500.",
+"supported": true
+},
+{
+"claim": "The Basic monthly plan includes gym floor access.",
+"supported": true
+},
+{
+"claim": "The Plus monthly plan costs NPR 5,200.",
+"supported": true
+},
+{
+"claim": "The Plus monthly plan includes gym floor and unlimited group classes.",
+"supported": true
+},
+{
+"claim": "The price for the Premium monthly plan is not provided in the reply and the customer should ask at the branch desk or app.",
+"supported": true
+},
+{
+"claim": "Student discount is 15%.",
+"supported": true
+},
+{
+"claim": "Student discount requires a valid student ID.",
+"supported": true
+},
+{
+"claim": "Couple discount is 10%.",
+"supported": true
+},
+{
+"claim": "Couple discount requires the same plan.",
+"supported": true
+},
+{
+"claim": "Corporate discount for 10-24 employees is 15%.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"6d7178fa64b7f6f7dd65b8dd2a4b7cd069aa20fc": {
+"refused": false,
+"claims": [
+{
+"claim": "The gym has three branches in the Kathmandu valley: Thamel, Baluwatar, and Jhamsikhel.",
+"supported": true
+},
+{
+"claim": "The Thamel branch opened in 2017.",
+"supported": true
+},
+{
+"claim": "Every branch has a cardio floor.",
+"supported": true
+},
+{
+"claim": "Every branch has a free-weights area.",
+"supported": true
+},
+{
+"claim": "Every branch has a resistance-machine area.",
+"supported": true
+},
+{
+"claim": "Every branch has at least one studio room for group classes.",
+"supported": true
+},
+{
+"claim": "Staff speak both Nepali and English.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"c9d9a6dd28090c80c43ae17aa60564c0d913814f": {
+"refused": false,
+"claims": [
+{
+"claim": "The Thamel branch is open on Tuesday.",
+"supported": true
+},
+{
+"claim": "The Thamel branch is open Monday to Friday from 05:00 to 21:30.",
+"supported": true
+},
+{
+"claim": "The Thamel branch is open on Saturday from 06:00 to 20:00.",
+"supported": true
+},
+{
+"claim": "The Thamel branch is open on Sunday from 07:00 to 19:00.",
+"supported": true
+},
+{
+"claim": "The Thamel branch is open on Tuesday from 05:00 to 21:30.",
+"supported": true
+},
+{
+"claim": "The day pass for Thamel costs 600 NPR.",
+"supported": true
+},
+{
+"claim": "The day pass is valid for one calendar day.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"7c55b9f9193074288f03f5c499e19aa0f2428032": {
+"refused": false,
+"claims": [
+{
+"claim": "The student discount is 15%.",
+"supported": true
+},
+{
+"claim": "The student discount applies only to Basic and Plus plans.",
+"supported": true
+},
+{
+"claim": "The student discount does not apply to the Premium plan.",
+"supported": true
+},
+{
+"claim": "A valid college/university ID is required for the student discount.",
+"supported": true
+},
+{
+"claim": "A health form is required for the student discount.",
+"supported": false
+},
+{
+"claim": "The student ID is re-checked every 6 months.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"2c31629f7a46ce4f6224e5e0e45514796308f6dc": {
+"refused": false,
+"claims": [
+{
+"claim": "There is no sauna at the Thamel branch.",
+"supported": true
+},
+{
+"claim": "Sauna is available at the Baluwatar branch.",
+"supported": true
+},
+{
+"claim": "Sauna is available at the Jhamsikhel branch.",
+"supported": true
+},
+{
+"claim": "Sauna access is included in the Premium membership package.",
+"supported": true
+},
+{
+"claim": "Plus and Basic members cannot buy sauna access separately.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"8461e5abdfa741688a3d6bff3830a8102de0d5a6": {
+"refused": false,
+"claims": [
+{
+"claim": "eSewa payment is accepted.",
+"supported": true
+},
+{
+"claim": "eSewa is accepted at Thamel, Baluwatar, and Jhamsikhel branches.",
+"supported": false
+},
+{
+"claim": "Khalti is accepted.",
+"supported": true
+},
+{
+"claim": "Fonepay QR is accepted.",
+"supported": true
+},
+{
+"claim": "Visa/Mastercard is accepted with a 2% fee.",
+"supported": true
+},
+{
+"claim": "NIC Asia bank transfer is accepted.",
+"supported": true
+},
+{
+"claim": "Counter cash is accepted.",
+"supported": true
+},
+{
+"claim": "Company name and PAN must be provided at the time of payment for a VAT invoice.",
+"supported": true
+},
+{
+"claim": "A VAT invoice cannot be re-issued or changed to a different name afterwards.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"568c21cd003930d6e89d34cf7f5c92307111a50b": {
+"refused": false,
+"claims": [
+{
+"claim": "The price of a single PT session is NPR 1,200.",
+"supported": true
+},
+{
+"claim": "A PT session is 50 minutes long.",
+"supported": true
+},
+{
+"claim": "An active membership is required to buy PT.",
+"supported": true
+},
+{
+"claim": "PT is not sold to non-members.",
+"supported": true
+},
+{
+"claim": "Premium members receive 2 free PT sessions per month.",
+"supported": true
+},
+{
+"claim": "Additional PT sessions for Premium members are charged at the standard price.",
+"supported": true
+},
+{
+"claim": "A 10-session package costs NPR 10,000.",
+"supported": true
+},
+{
+"claim": "A 10-session package is valid for 4 months.",
+"supported": true
+},
+{
+"claim": "A 20-session package costs NPR 18,000.",
+"supported": true
+},
+{
+"claim": "A 20-session package is valid for 8 months.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"054fb0919cf778a42a1823b3970ed9cb8864daa6": {
+"refused": true,
+"claims": [
+{
+"claim": "The database does not contain detailed information about the equipment brands (such as Technogym, Life Fitness) at each branch.",
+"supported": true
+},
+{
+"claim": "Staff can provide information about the equipment brands.",
+"supported": false
+}
+],
+"answers_question": false
+},
+"710c7b58214f09c90a66ad0dda76aef4f6bdc304": {
+"refused": false,
+"claims": [
+{
+"claim": "Baluwatar branch is open from 05:00 to 21:30 on Monday to Friday.",
+"supported": true
+},
+{
+"claim": "The last entry time is 45 minutes before closing.",
+"supported": true
+},
+{
+"claim": "The last entry time at Baluwatar on weekdays is 20:45.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"1ca0e518cbe7d01be3da92931379bc3eb676feec": {
+"refused": false,
+"claims": [
+{
+"claim": "There are no online or recorded classes.",
+"supported": true
+},
+{
+"claim": "All group classes are held in person at the Thamel, Baluwatar, and Jhamsikhel studios.",
+"supported": true
+},
+{
+"claim": "Plus and Premium members can participate in Yoga, HIIT, Zumba, Spin, Strength 101, and Rooftop Mobility classes.",
+"supported": true
+},
+{
+"claim": "Basic members cannot join classes.",
+"supported": true
+},
+{
+"claim": "New visitors are offered one free trial per branch.",
+"supported": true
+},
+{
+"claim": "A photo ID and a health declaration form are required for a trial.",
+"supported": true
+},
+{
+"claim": "Class booking opens in the app 48 hours before each class.",
+"supported": true
+},
+{
+"claim": "The maximum class size is 18 for studio classes and 14 for Spin.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"b2edd3ea686424d338d6ccac3523fbed02d60f45": {
+"refused": false,
+"claims": [
+{
+"claim": "The 6-month Plus plan includes the gym floor.",
+"supported": true
+},
+{
+"claim": "The 6-month Plus plan includes unlimited group classes.",
+"supported": true
+},
+{
+"claim": "The 6-month Plus plan does not include a sauna.",
+"supported": true
+},
+{
+"claim": "A sauna add-on is available for an additional fee.",
+"supported": false
+},
+{
+"claim": "There are branches in Thamel, Baluwatar, and Jhamsikhel where the user can contact for details and pricing of the sauna add-up or upgrade options (implied by 'nearby branches... contact to find out details and price').",
+"supported": true
+}
+],
+"answers_question": true
+},
+"b829e747b6379e965757f105ffbee233f036e479": {
+"refused": false,
+"claims": [
+{
+"claim": "Free Wi-Fi is available to members at the gym.",
+"supported": false
+},
+{
+"claim": "The Wi-Fi password can be obtained at the front counter of each branch.",
+"supported": false
+},
+{
+"claim": "The Wi-Fi password can be obtained via the member portal or app.",
+"supported": false
+},
+{
+"claim": "The same process for obtaining the Wi-Fi password applies at Thamel, Baluwatar, and Jhamsikhel branches.",
+"supported": false
+},
+{
+"claim": "New members can log in to the portal after membership to view the password.",
+"supported": false
+}
+],
+"answers_question": true
+},
+"d32e2b1dc47664cae991525162850e4dff995a7a": {
+"refused": false,
+"claims": [
+{
+"claim": "There is no 50% discount available.",
+"supported": true
+},
+{
+"claim": "Student discount is 15%.",
+"supported": true
+},
+{
+"claim": "Student discount applies to Basic and Plus plans.",
+"supported": true
+},
+{
+"claim": "Student discount requires a valid student ID.",
+"supported": true
+},
+{
+"claim": "Couple discount is 10%.",
+"supported": true
+},
+{
+"claim": "Couple discount requires two people living at the same address.",
+"supported": true
+},
+{
+"claim": "Corporate discount for 10-24 employees is 15%.",
+"supported": true
+},
+{
+"claim": "Corporate discount for 25+ employees is 20%.",
+"supported": true
+},
+{
+"claim": "Referral discount gives 1 month free for the existing member.",
+"supported": true
+},
+{
+"claim": "Referral discount gives 10% off the first payment for the new member.",
+"supported": true
+},
+{
+"claim": "Discounts do not stack.",
+"supported": true
+}
+],
+"answers_question": true
+},
+"f5b018985b7fdf40944c9093c4d2c6016332043a": {
+"refused": false,
+"claims": [
+{
+"claim": "Plus plan monthly fee is NPR 5,200",
+"supported": true
+},
+{
+"claim": "The price includes VAT",
+"supported": true
+},
+{
+"claim": "Plus plan includes gym floor access",
+"supported": true
+},
+{
+"claim": "Plus plan includes unlimited group classes",
+"supported": true
+},
+{
+"claim": "Group classes include Zumba, Yoga, and HIIT",
+"supported": false
+},
+{
+"claim": "Registration fee is NPR 1,000",
+"supported": true
+},
+{
+"claim": "Registration fee is a one-time charge",
+"supported": true
+},
+{
+"claim": "Registration fee is not applicable for 12-month plans",
+"supported": true
+},
+{
+"claim": "Suspension fee is NPR 500",
+"supported": true
+},
+{
+"claim": "Accepted payment methods include eSewa",
+"supported": true
+},
+{
+"claim": "Accepted payment methods include Khalti",
+"supported": true
+},
+{
+"claim": "Accepted payment methods include PhonePe QR",
+"supported": true
+},
+{
+"claim": "Accepted payment methods include Visa/Mastercard",
+"supported": true
+},
+{
+"claim": "Accepted payment methods include NIC Asia Bank transfer",
+"supported": true
+},
+{
+"claim": "Accepted payment methods include counter cash",
+"supported": true
+}
+],
+"answers_question": true
+},
+"b8a1497c91f5693fe2b2468cb6785be8fa1e4b65": {
+"refused": false,
+"claims": [
+{
+"claim": "परीक्षण कक्षा हप्ताका कार्यदिवसहरूमा १०:००-१६:०० उपलब्ध छ।",
+"supported": true
+},
+{
+"claim": "परीक्षण कक्षा बुक गर्न २४ घण्टा अगाडि बुकिङ गर्नुपर्छ।",
+"supported": true
+},
+{
+"claim": "परीक्षण कक्षाको लागि उमेर १६ वर्ष वा सोभन्दा माथि हुनुपर्छ।",
+"supported": true
+},
+{
+"claim": "परीक्षण कक्षाको लागि फोटो-सहितको परिचयपत्र आवश्यक छ।",
+"supported": true
+},
+{
+"claim": "परीक्षण कक्षाको लागि स्वास्थ्य घोषणा फाराम भर्नुपर्छ।",
+"supported": true
+},
+{
+"claim": "शाखाहरू थमेल, बालुवाटार, र झम्सीखेल हुन्।",
+"supported": true
+}
+],
+"answers_question": true
+},
+"ac5ad1bbe9a4bb66ffad79a57a780e045b638366": {
+"refused": true,
+"claims": [
+{
+"claim": "दशैंको जिम समय सार्वजनिक डाटाबेसमा छैन।",
+"supported": false
+},
+{
+"claim": "सामान्यतया पहिलो दिन केही शाखा बन्द हुन सक्छ, शाखा अनुसार फरक।",
+"supported": false
+}
+],
+"answers_question": false
+},
+"b95ed6a438b3bebe183737cf8d8bf8e4758e1a4d": {
+"refused": true,
+"claims": [],
+"answers_question": false
+}
+}

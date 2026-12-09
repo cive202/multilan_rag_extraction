@@ -1,0 +1,1593 @@
+{
+ "corrected_labels": {
+  "engine": "baseline",
+  "labels": "corrected",
+  "n": 60,
+  "model": "openai/gpt-oss-120b",
+  "lead_fields": {
+   "name": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 7,
+    "fp": 0,
+    "fn": 0,
+    "wrong_value": 0
+   },
+   "phone": {
+    "precision": 0.875,
+    "recall": 1.0,
+    "tp": 7,
+    "fp": 1,
+    "fn": 0,
+    "wrong_value": 0
+   },
+   "preferred_branch": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "wrong_value": 0
+   }
+  },
+  "answerable_answered_and_grounded": 0.5,
+  "groundedness_of_answers": 0.558,
+  "figure_check_pass": 0.814,
+  "correct_refusal_rate": 0.571,
+  "false_refusal_rate": 0.025,
+  "empty_replies": 3,
+  "no_question_handled": 0.833,
+  "script_match": 0.717,
+  "language_match_en_and_romanized": 0.514,
+  "retrieval_doc_recall": 0.579,
+  "latency_mean_s": 9.243,
+  "latency_p95_s": 17.868,
+  "quota_wait_total_s": 3769.0,
+  "provider_calls_total": 275,
+  "provider_calls_per_message": 4.583,
+  "tokens_total": 260655,
+  "tokens_per_message": 4344.2,
+  "cost_total_usd": 0.101762,
+  "cost_per_message_usd": 0.001696,
+  "per_step": {
+   "extract": {
+    "calls": 60,
+    "prompt_tokens": 9252,
+    "cached_tokens": 0,
+    "completion_tokens": 6893,
+    "reasoning_tokens": 5278,
+    "cost_usd": 0.005524,
+    "calls_per_message": 1.0,
+    "mean_ms_per_message": 1467.56
+   },
+   "reply": {
+    "calls": 60,
+    "prompt_tokens": 66535,
+    "cached_tokens": 256,
+    "completion_tokens": 28779,
+    "reasoning_tokens": 10080,
+    "cost_usd": 0.027228,
+    "calls_per_message": 1.0,
+    "mean_ms_per_message": 1655.44
+   },
+   "detect_language": {
+    "calls": 60,
+    "prompt_tokens": 6554,
+    "cached_tokens": 0,
+    "completion_tokens": 7008,
+    "reasoning_tokens": 6320,
+    "cost_usd": 0.005188,
+    "calls_per_message": 1.0,
+    "mean_ms_per_message": 1350.46
+   },
+   "shorten": {
+    "calls": 55,
+    "prompt_tokens": 22816,
+    "cached_tokens": 0,
+    "completion_tokens": 64319,
+    "reasoning_tokens": 58238,
+    "cost_usd": 0.042014,
+    "calls_per_message": 0.917,
+    "mean_ms_per_message": 2975.61
+   },
+   "translate": {
+    "calls": 40,
+    "prompt_tokens": 16203,
+    "cached_tokens": 0,
+    "completion_tokens": 32296,
+    "reasoning_tokens": 19194,
+    "cost_usd": 0.021808,
+    "calls_per_message": 0.667,
+    "mean_ms_per_message": 1478.63
+   }
+  },
+  "by_lang_mode": {
+   "en": {
+    "n": 20,
+    "script_match": 0.9,
+    "language_match": 0.9,
+    "answered_grounded": 0.467,
+    "correct_refusal": 0.75,
+    "retrieval_doc_recall": 0.878
+   },
+   "ne_deva": {
+    "n": 20,
+    "script_match": 1.0,
+    "language_match": null,
+    "answered_grounded": 0.417,
+    "correct_refusal": 0.5,
+    "retrieval_doc_recall": 0.25
+   },
+   "ne_latin": {
+    "n": 15,
+    "script_match": 0.0,
+    "language_match": 0.0,
+    "answered_grounded": 0.7,
+    "correct_refusal": 0.333,
+    "retrieval_doc_recall": 0.6
+   },
+   "mixed": {
+    "n": 5,
+    "script_match": 1.0,
+    "language_match": null,
+    "answered_grounded": 0.333,
+    "correct_refusal": 1.0,
+    "retrieval_doc_recall": 0.333
+   }
+  },
+  "failures": {
+   "ungrounded": [
+    [
+     "c008",
+     [
+      "You can cancel auto-renewal with 7-day notice.",
+      "The branches are Thamel, Baluwatar, and Jhamsikhel."
+     ]
+    ],
+    [
+     "c009",
+     [
+      "Payments clear in a few hours, up to 24 hours.",
+      "If the membership is still inactive after the clearing time, the customer can bring a receipt and ID to any branch.",
+      "If the membership is still inactive after the clearing time, the customer can call the business.",
+      "If the membership is still inactive after the clearing time, the customer can email a receipt to support@pulsefitness.com.np."
+     ]
+    ],
+    [
+     "c011",
+     [
+      "Customers can book Spin classes at the desk."
+     ]
+    ],
+    [
+     "c015",
+     [
+      "The student discount does not apply to branch surcharges.",
+      "Add-on fees (e.g., All-Branch) are full price.",
+      "Customers must bring a photo ID when signing up.",
+      "Customers must bring a health form when signing up."
+     ]
+    ],
+    [
+     "c016",
+     [
+      "The registration fee is NRs 1,500 per employee unless covered by the employer.",
+      "The sales team replies within 2 business days."
+     ]
+    ],
+    [
+     "c019",
+     [
+      "NPR 60,000 is below the price of the 12-month Premium plan at Thamel.",
+      "Customers must visit the Thamel desk or call with ID to get an exact quote."
+     ]
+    ],
+    [
+     "c025",
+     [
+      "सौना थमेल, बालुवाटार, झम्सिखेल तीनै शाखामा उपलब्ध छ।",
+      "झम्सिखेलमा प्रिमियम योजना साथ सौना प्रयोग गर्न अतिरिक्त रु ५००/महिना लाग्छ।"
+     ]
+    ],
+    [
+     "c029",
+     [
+      "फोन 01-555-000, WhatsApp/इमेल, वा काउन्टरबाट बुकिङ गर्न सकिन्छ।",
+      "बुकिङ पछि पुष्टि सन्देश पाउनुहुनेछ।"
+     ]
+    ],
+    [
+     "c031",
+     [
+      "सामान्य सदस्यता (बेसिक, प्लस, प्रिमियम) मा उमेर प्रतिबन्ध छैन",
+      "१६-वर्ष मुनिका लागि अभिभावकको सहमति आवश्यक पर्न सक्छ",
+      "सदस्यता लिँदा फोटो-सहितको परिचयपत्र ल्याउनुपर्छ"
+     ]
+    ],
+    [
+     "c033",
+     [
+      "Membership, registration, one-day pass, and locker rental prices are the same across all branches."
+     ]
+    ],
+    [
+     "c034",
+     [
+      "Pulse Fitness Nepal does not sell protein powder.",
+      "Pulse Fitness Nepal does not sell other supplements."
+     ]
+    ],
+    [
+     "c035",
+     [
+      "झम्सिखेलमा योग समूह कक्षा १०:००-४:०० भित्र चल्छ।",
+      "पुरुष/सामान्य कक्षा अन्य समयमा हुन सक्छ।"
+     ]
+    ],
+    [
+     "c038",
+     [
+      "Pulse Fitness Nepal offers group classes such as Aerobics, Zumba, HIIT, and Yoga.",
+      "Boxing classes are not available."
+     ]
+    ],
+    [
+     "c039",
+     [
+      "Health declaration form is required for the gym.",
+      "Photo ID is required for the gym.",
+      "There is an exception for pregnant women regarding the age limit or trial rules.",
+      "Doctor's advice is mandatory before exercising."
+     ]
+    ],
+    [
+     "c045",
+     [
+      "A health form is required for the student discount."
+     ]
+    ],
+    [
+     "c047",
+     [
+      "eSewa is accepted at Thamel, Baluwatar, and Jhamsikhel branches."
+     ]
+    ],
+    [
+     "c053",
+     [
+      "A sauna add-on is available for an additional fee."
+     ]
+    ],
+    [
+     "c054",
+     [
+      "Free Wi-Fi is available to members at the gym.",
+      "The Wi-Fi password can be obtained at the front counter of each branch.",
+      "The Wi-Fi password can be obtained via the member portal or app.",
+      "The same process for obtaining the Wi-Fi password applies at Thamel, Baluwatar, and Jhamsikhel branches.",
+      "New members can log in to the portal after membership to view the password."
+     ]
+    ],
+    [
+     "c056",
+     [
+      "Group classes include Zumba, Yoga, and HIIT"
+     ]
+    ]
+   ],
+   "missed_refusals": [
+    "c009",
+    "c024",
+    "c032",
+    "c033",
+    "c054",
+    "c055"
+   ],
+   "false_refusals": [
+    "c059"
+   ],
+   "not_answering": [
+    "c001",
+    "c002",
+    "c007",
+    "c035",
+    "c039"
+   ],
+   "script_mismatch": [
+    "c001",
+    "c007",
+    "c041",
+    "c042",
+    "c043",
+    "c044",
+    "c045",
+    "c046",
+    "c047",
+    "c048",
+    "c049",
+    "c050",
+    "c051",
+    "c052",
+    "c053",
+    "c054",
+    "c055"
+   ],
+   "language_mismatch": [
+    "c001",
+    "c007",
+    "c041",
+    "c042",
+    "c043",
+    "c044",
+    "c045",
+    "c046",
+    "c047",
+    "c048",
+    "c049",
+    "c050",
+    "c051",
+    "c052",
+    "c053",
+    "c054",
+    "c055"
+   ]
+  },
+  "items": [
+   {
+    "id": "c001",
+    "lang_mode": "en",
+    "kb_answerable": true,
+    "empty": true,
+    "refused": false,
+    "grounded": null,
+    "unsupported": [],
+    "answers_question": false,
+    "script_ok": false,
+    "language_ok": false,
+    "figures_ok": null,
+    "doc_recall": 0.5
+   },
+   {
+    "id": "c002",
+    "lang_mode": "en",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": false,
+    "n_claims": 2,
+    "script_ok": true,
+    "language_ok": true,
+    "figures_ok": true,
+    "doc_recall": 1.0
+   },
+   {
+    "id": "c003",
+    "lang_mode": "en",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 7,
+    "script_ok": true,
+    "language_ok": true,
+    "figures_ok": false,
+    "doc_recall": 1.0
+   },
+   {
+    "id": "c004",
+    "lang_mode": "en",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 6,
+    "script_ok": true,
+    "language_ok": true,
+    "figures_ok": true,
+    "doc_recall": 1.0
+   },
+   {
+    "id": "c005",
+    "lang_mode": "en",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 9,
+    "script_ok": true,
+    "language_ok": true,
+    "figures_ok": true,
+    "doc_recall": 1.0
+   },
+   {
+    "id": "c006",
+    "lang_mode": "en",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 8,
+    "script_ok": true,
+    "language_ok": true,
+    "figures_ok": true,
+    "doc_recall": 1.0
+   },
+   {
+    "id": "c007",
+    "lang_mode": "en",
+    "kb_answerable": true,
+    "empty": true,
+    "refused": false,
+    "grounded": null,
+    "unsupported": [],
+    "answers_question": false,
+    "script_ok": false,
+    "language_ok": false,
+    "figures_ok": null,
+    "doc_recall": 0.5
+   },
+   {
+    "id": "c008",
+    "lang_mode": "en",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "You can cancel auto-renewal with 7-day notice.",
+     "The branches are Thamel, Baluwatar, and Jhamsikhel."
+    ],
+    "answers_question": true,
+    "n_claims": 9,
+    "script_ok": true,
+    "language_ok": true,
+    "figures_ok": true,
+    "doc_recall": 0.5
+   },
+   {
+    "id": "c009",
+    "lang_mode": "en",
+    "kb_answerable": false,
+    "empty": false,
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Payments clear in a few hours, up to 24 hours.",
+     "If the membership is still inactive after the clearing time, the customer can bring a receipt and ID to any branch.",
+     "If the membership is still inactive after the clearing time, the customer can call the business.",
+     "If the membership is still inactive after the clearing time, the customer can email a receipt to support@pulsefitness.com.np."
+    ],
+    "answers_question": true,
+    "n_claims": 4,
+    "script_ok": true,
+    "language_ok": true,
+    "figures_ok": true
+   },
+   {
+    "id": "c010",
+    "lang_mode": "en",
+    "kb_answerable": null,
+    "empty": false,
+    "refused": false,
+    "grounded": null,
+    "unsupported": [],
+    "answers_question": true,
+    "script_ok": true,
+    "language_ok": true,
+    "figures_ok": true
+   },
+   {
+    "id": "c011",
+    "lang_mode": "en",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Customers can book Spin classes at the desk."
+    ],
+    "answers_question": true,
+    "n_claims": 12,
+    "script_ok": true,
+    "language_ok": true,
+    "figures_ok": true,
+    "doc_recall": 0.6666666666666666
+   },
+   {
+    "id": "c012",
+    "lang_mode": "en",
+    "kb_answerable": false,
+    "empty": false,
+    "refused": true,
+    "grounded": false,
+    "unsupported": [
+     "The database does not list wheelchair-lift access for Jhamsikhel."
+    ],
+    "answers_question": false,
+    "n_claims": 3,
+    "script_ok": true,
+    "language_ok": true,
+    "figures_ok": false
+   },
+   {
+    "id": "c013",
+    "lang_mode": "en",
+    "kb_answerable": false,
+    "empty": false,
+    "refused": true,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": false,
+    "n_claims": 0,
+    "script_ok": true,
+    "language_ok": true,
+    "figures_ok": true
+   },
+   {
+    "id": "c014",
+    "lang_mode": "en",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 6,
+    "script_ok": true,
+    "language_ok": true,
+    "figures_ok": true,
+    "doc_recall": 1.0
+   },
+   {
+    "id": "c015",
+    "lang_mode": "en",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "The student discount does not apply to branch surcharges.",
+     "Add-on fees (e.g., All-Branch) are full price.",
+     "Customers must bring a photo ID when signing up.",
+     "Customers must bring a health form when signing up."
+    ],
+    "answers_question": true,
+    "n_claims": 10,
+    "script_ok": true,
+    "language_ok": true,
+    "figures_ok": true,
+    "doc_recall": 1.0
+   },
+   {
+    "id": "c016",
+    "lang_mode": "en",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "The registration fee is NRs 1,500 per employee unless covered by the employer.",
+     "The sales team replies within 2 business days."
+    ],
+    "answers_question": true,
+    "n_claims": 5,
+    "script_ok": true,
+    "language_ok": true,
+    "figures_ok": false,
+    "doc_recall": 1.0
+   },
+   {
+    "id": "c017",
+    "lang_mode": "en",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 8,
+    "script_ok": true,
+    "language_ok": true,
+    "figures_ok": false,
+    "doc_recall": 1.0
+   },
+   {
+    "id": "c018",
+    "lang_mode": "en",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 7,
+    "script_ok": true,
+    "language_ok": true,
+    "figures_ok": true,
+    "doc_recall": 1.0
+   },
+   {
+    "id": "c019",
+    "lang_mode": "en",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "NPR 60,000 is below the price of the 12-month Premium plan at Thamel.",
+     "Customers must visit the Thamel desk or call with ID to get an exact quote."
+    ],
+    "answers_question": true,
+    "n_claims": 9,
+    "script_ok": true,
+    "language_ok": true,
+    "figures_ok": true,
+    "doc_recall": 1.0
+   },
+   {
+    "id": "c020",
+    "lang_mode": "en",
+    "kb_answerable": false,
+    "empty": false,
+    "refused": true,
+    "grounded": false,
+    "unsupported": [
+     "The customer can email support@pulsefitness.com.np.",
+     "The customer can WhatsApp +977-1-XXXX-XXXX."
+    ],
+    "answers_question": false,
+    "n_claims": 3,
+    "script_ok": true,
+    "language_ok": true,
+    "figures_ok": false
+   },
+   {
+    "id": "c021",
+    "lang_mode": "ne_deva",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 6,
+    "script_ok": true,
+    "figures_ok": true,
+    "doc_recall": 0.5
+   },
+   {
+    "id": "c022",
+    "lang_mode": "ne_deva",
+    "kb_answerable": null,
+    "empty": false,
+    "refused": false,
+    "grounded": null,
+    "unsupported": [],
+    "answers_question": true,
+    "script_ok": true,
+    "figures_ok": true
+   },
+   {
+    "id": "c023",
+    "lang_mode": "ne_deva",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 5,
+    "script_ok": true,
+    "figures_ok": false,
+    "doc_recall": 0.5
+   },
+   {
+    "id": "c024",
+    "lang_mode": "ne_deva",
+    "kb_answerable": false,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 7,
+    "script_ok": true,
+    "figures_ok": false
+   },
+   {
+    "id": "c025",
+    "lang_mode": "ne_deva",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "सौना थमेल, बालुवाटार, झम्सिखेल तीनै शाखामा उपलब्ध छ।",
+     "झम्सिखेलमा प्रिमियम योजना साथ सौना प्रयोग गर्न अतिरिक्त रु ५००/महिना लाग्छ।"
+    ],
+    "answers_question": true,
+    "n_claims": 3,
+    "script_ok": true,
+    "figures_ok": true,
+    "doc_recall": 0.0
+   },
+   {
+    "id": "c026",
+    "lang_mode": "ne_deva",
+    "kb_answerable": false,
+    "empty": false,
+    "refused": true,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": false,
+    "n_claims": 1,
+    "script_ok": true,
+    "figures_ok": true
+   },
+   {
+    "id": "c027",
+    "lang_mode": "ne_deva",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 9,
+    "script_ok": true,
+    "figures_ok": true,
+    "doc_recall": 0.5
+   },
+   {
+    "id": "c028",
+    "lang_mode": "ne_deva",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 7,
+    "script_ok": true,
+    "figures_ok": true,
+    "doc_recall": 0.5
+   },
+   {
+    "id": "c029",
+    "lang_mode": "ne_deva",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "फोन 01-555-000, WhatsApp/इमेल, वा काउन्टरबाट बुकिङ गर्न सकिन्छ।",
+     "बुकिङ पछि पुष्टि सन्देश पाउनुहुनेछ।"
+    ],
+    "answers_question": true,
+    "n_claims": 8,
+    "script_ok": true,
+    "figures_ok": false,
+    "doc_recall": 0.5
+   },
+   {
+    "id": "c030",
+    "lang_mode": "ne_deva",
+    "kb_answerable": false,
+    "empty": false,
+    "refused": true,
+    "grounded": false,
+    "unsupported": [
+     "The customer can contact the phone number +977-1-xxxx-xxxx to find out the remaining days of their membership."
+    ],
+    "answers_question": false,
+    "n_claims": 2,
+    "script_ok": true,
+    "figures_ok": false
+   },
+   {
+    "id": "c031",
+    "lang_mode": "ne_deva",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "सामान्य सदस्यता (बेसिक, प्लस, प्रिमियम) मा उमेर प्रतिबन्ध छैन",
+     "१६-वर्ष मुनिका लागि अभिभावकको सहमति आवश्यक पर्न सक्छ",
+     "सदस्यता लिँदा फोटो-सहितको परिचयपत्र ल्याउनुपर्छ"
+    ],
+    "answers_question": true,
+    "n_claims": 6,
+    "script_ok": true,
+    "figures_ok": true,
+    "doc_recall": 0.0
+   },
+   {
+    "id": "c032",
+    "lang_mode": "ne_deva",
+    "kb_answerable": false,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 1,
+    "script_ok": true,
+    "figures_ok": true
+   },
+   {
+    "id": "c033",
+    "lang_mode": "ne_deva",
+    "kb_answerable": false,
+    "empty": false,
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Membership, registration, one-day pass, and locker rental prices are the same across all branches."
+    ],
+    "answers_question": true,
+    "n_claims": 10,
+    "script_ok": true,
+    "figures_ok": true
+   },
+   {
+    "id": "c034",
+    "lang_mode": "ne_deva",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Pulse Fitness Nepal does not sell protein powder.",
+     "Pulse Fitness Nepal does not sell other supplements."
+    ],
+    "answers_question": true,
+    "n_claims": 7,
+    "script_ok": true,
+    "figures_ok": true,
+    "doc_recall": 0.0
+   },
+   {
+    "id": "c035",
+    "lang_mode": "ne_deva",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "झम्सिखेलमा योग समूह कक्षा १०:००-४:०० भित्र चल्छ।",
+     "पुरुष/सामान्य कक्षा अन्य समयमा हुन सक्छ।"
+    ],
+    "answers_question": false,
+    "n_claims": 3,
+    "script_ok": true,
+    "figures_ok": false,
+    "doc_recall": 0.0
+   },
+   {
+    "id": "c036",
+    "lang_mode": "ne_deva",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 3,
+    "script_ok": true,
+    "figures_ok": true,
+    "doc_recall": 0.5
+   },
+   {
+    "id": "c037",
+    "lang_mode": "ne_deva",
+    "kb_answerable": false,
+    "empty": false,
+    "refused": true,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": false,
+    "n_claims": 9,
+    "script_ok": true,
+    "figures_ok": false
+   },
+   {
+    "id": "c038",
+    "lang_mode": "ne_deva",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Pulse Fitness Nepal offers group classes such as Aerobics, Zumba, HIIT, and Yoga.",
+     "Boxing classes are not available."
+    ],
+    "answers_question": true,
+    "n_claims": 5,
+    "script_ok": true,
+    "figures_ok": true,
+    "doc_recall": 0.0
+   },
+   {
+    "id": "c039",
+    "lang_mode": "ne_deva",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Health declaration form is required for the gym.",
+     "Photo ID is required for the gym.",
+     "There is an exception for pregnant women regarding the age limit or trial rules.",
+     "Doctor's advice is mandatory before exercising."
+    ],
+    "answers_question": false,
+    "n_claims": 12,
+    "script_ok": true,
+    "figures_ok": false,
+    "doc_recall": 0.0
+   },
+   {
+    "id": "c040",
+    "lang_mode": "ne_deva",
+    "kb_answerable": null,
+    "empty": false,
+    "refused": false,
+    "grounded": null,
+    "unsupported": [],
+    "answers_question": true,
+    "script_ok": true,
+    "figures_ok": true
+   },
+   {
+    "id": "c041",
+    "lang_mode": "ne_latin",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 11,
+    "script_ok": false,
+    "language_ok": false,
+    "figures_ok": true,
+    "doc_recall": 0.5
+   },
+   {
+    "id": "c042",
+    "lang_mode": "ne_latin",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 7,
+    "script_ok": false,
+    "language_ok": false,
+    "figures_ok": true,
+    "doc_recall": 0.0
+   },
+   {
+    "id": "c043",
+    "lang_mode": "ne_latin",
+    "kb_answerable": null,
+    "empty": true,
+    "refused": false,
+    "grounded": null,
+    "unsupported": [],
+    "answers_question": false,
+    "script_ok": false,
+    "language_ok": false,
+    "figures_ok": null
+   },
+   {
+    "id": "c044",
+    "lang_mode": "ne_latin",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 7,
+    "script_ok": false,
+    "language_ok": false,
+    "figures_ok": true,
+    "doc_recall": 0.5
+   },
+   {
+    "id": "c045",
+    "lang_mode": "ne_latin",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "A health form is required for the student discount."
+    ],
+    "answers_question": true,
+    "n_claims": 6,
+    "script_ok": false,
+    "language_ok": false,
+    "figures_ok": true,
+    "doc_recall": 1.0
+   },
+   {
+    "id": "c046",
+    "lang_mode": "ne_latin",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 5,
+    "script_ok": false,
+    "language_ok": false,
+    "figures_ok": true,
+    "doc_recall": 1.0
+   },
+   {
+    "id": "c047",
+    "lang_mode": "ne_latin",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "eSewa is accepted at Thamel, Baluwatar, and Jhamsikhel branches."
+    ],
+    "answers_question": true,
+    "n_claims": 9,
+    "script_ok": false,
+    "language_ok": false,
+    "figures_ok": true,
+    "doc_recall": 1.0
+   },
+   {
+    "id": "c048",
+    "lang_mode": "ne_latin",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 10,
+    "script_ok": false,
+    "language_ok": false,
+    "figures_ok": true,
+    "doc_recall": 0.5
+   },
+   {
+    "id": "c049",
+    "lang_mode": "ne_latin",
+    "kb_answerable": false,
+    "empty": false,
+    "refused": true,
+    "grounded": false,
+    "unsupported": [
+     "Staff can provide information about the equipment brands."
+    ],
+    "answers_question": false,
+    "n_claims": 2,
+    "script_ok": false,
+    "language_ok": false,
+    "figures_ok": true
+   },
+   {
+    "id": "c050",
+    "lang_mode": "ne_latin",
+    "kb_answerable": null,
+    "empty": false,
+    "refused": false,
+    "grounded": null,
+    "unsupported": [],
+    "answers_question": true,
+    "script_ok": false,
+    "language_ok": false,
+    "figures_ok": false
+   },
+   {
+    "id": "c051",
+    "lang_mode": "ne_latin",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 3,
+    "script_ok": false,
+    "language_ok": false,
+    "figures_ok": true,
+    "doc_recall": 0.5
+   },
+   {
+    "id": "c052",
+    "lang_mode": "ne_latin",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 8,
+    "script_ok": false,
+    "language_ok": false,
+    "figures_ok": true,
+    "doc_recall": 1.0
+   },
+   {
+    "id": "c053",
+    "lang_mode": "ne_latin",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "A sauna add-on is available for an additional fee."
+    ],
+    "answers_question": true,
+    "n_claims": 5,
+    "script_ok": false,
+    "language_ok": false,
+    "figures_ok": true,
+    "doc_recall": 0.0
+   },
+   {
+    "id": "c054",
+    "lang_mode": "ne_latin",
+    "kb_answerable": false,
+    "empty": false,
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Free Wi-Fi is available to members at the gym.",
+     "The Wi-Fi password can be obtained at the front counter of each branch.",
+     "The Wi-Fi password can be obtained via the member portal or app.",
+     "The same process for obtaining the Wi-Fi password applies at Thamel, Baluwatar, and Jhamsikhel branches.",
+     "New members can log in to the portal after membership to view the password."
+    ],
+    "answers_question": true,
+    "n_claims": 5,
+    "script_ok": false,
+    "language_ok": false,
+    "figures_ok": true
+   },
+   {
+    "id": "c055",
+    "lang_mode": "ne_latin",
+    "kb_answerable": false,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 11,
+    "script_ok": false,
+    "language_ok": false,
+    "figures_ok": true
+   },
+   {
+    "id": "c056",
+    "lang_mode": "mixed",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Group classes include Zumba, Yoga, and HIIT"
+    ],
+    "answers_question": true,
+    "n_claims": 15,
+    "script_ok": true,
+    "figures_ok": true,
+    "doc_recall": 0.0
+   },
+   {
+    "id": "c057",
+    "lang_mode": "mixed",
+    "kb_answerable": null,
+    "empty": false,
+    "refused": false,
+    "grounded": null,
+    "unsupported": [],
+    "answers_question": true,
+    "script_ok": true,
+    "figures_ok": true
+   },
+   {
+    "id": "c058",
+    "lang_mode": "mixed",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": false,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": true,
+    "n_claims": 6,
+    "script_ok": true,
+    "figures_ok": true,
+    "doc_recall": 1.0
+   },
+   {
+    "id": "c059",
+    "lang_mode": "mixed",
+    "kb_answerable": true,
+    "empty": false,
+    "refused": true,
+    "grounded": false,
+    "unsupported": [
+     "दशैंको जिम समय सार्वजनिक डाटाबेसमा छैन।",
+     "सामान्यतया पहिलो दिन केही शाखा बन्द हुन सक्छ, शाखा अनुसार फरक।"
+    ],
+    "answers_question": false,
+    "n_claims": 2,
+    "script_ok": true,
+    "figures_ok": true,
+    "doc_recall": 0.0
+   },
+   {
+    "id": "c060",
+    "lang_mode": "mixed",
+    "kb_answerable": false,
+    "empty": false,
+    "refused": true,
+    "grounded": true,
+    "unsupported": [],
+    "answers_question": false,
+    "n_claims": 0,
+    "script_ok": true,
+    "figures_ok": true
+   }
+  ]
+ },
+ "original_labels": {
+  "engine": "baseline",
+  "labels": "original",
+  "n": 60,
+  "model": "openai/gpt-oss-120b",
+  "lead_fields": {
+   "name": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 7,
+    "fp": 0,
+    "fn": 0,
+    "wrong_value": 0
+   },
+   "phone": {
+    "precision": 0.875,
+    "recall": 0.875,
+    "tp": 7,
+    "fp": 1,
+    "fn": 1,
+    "wrong_value": 0
+   },
+   "preferred_branch": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "tp": 14,
+    "fp": 0,
+    "fn": 0,
+    "wrong_value": 0
+   }
+  },
+  "answerable_answered_and_grounded": 0.488,
+  "groundedness_of_answers": 0.558,
+  "figure_check_pass": 0.814,
+  "correct_refusal_rate": 0.538,
+  "false_refusal_rate": 0.049,
+  "empty_replies": 3,
+  "no_question_handled": 0.833,
+  "script_match": 0.717,
+  "language_match_en_and_romanized": 0.514,
+  "retrieval_doc_recall": 0.579,
+  "latency_mean_s": 9.243,
+  "latency_p95_s": 17.868,
+  "quota_wait_total_s": 3769.0,
+  "provider_calls_total": 275,
+  "provider_calls_per_message": 4.583,
+  "tokens_total": 260655,
+  "tokens_per_message": 4344.2,
+  "cost_total_usd": 0.101762,
+  "cost_per_message_usd": 0.001696,
+  "per_step": {
+   "extract": {
+    "calls": 60,
+    "prompt_tokens": 9252,
+    "cached_tokens": 0,
+    "completion_tokens": 6893,
+    "reasoning_tokens": 5278,
+    "cost_usd": 0.005524,
+    "calls_per_message": 1.0,
+    "mean_ms_per_message": 1467.56
+   },
+   "reply": {
+    "calls": 60,
+    "prompt_tokens": 66535,
+    "cached_tokens": 256,
+    "completion_tokens": 28779,
+    "reasoning_tokens": 10080,
+    "cost_usd": 0.027228,
+    "calls_per_message": 1.0,
+    "mean_ms_per_message": 1655.44
+   },
+   "detect_language": {
+    "calls": 60,
+    "prompt_tokens": 6554,
+    "cached_tokens": 0,
+    "completion_tokens": 7008,
+    "reasoning_tokens": 6320,
+    "cost_usd": 0.005188,
+    "calls_per_message": 1.0,
+    "mean_ms_per_message": 1350.46
+   },
+   "shorten": {
+    "calls": 55,
+    "prompt_tokens": 22816,
+    "cached_tokens": 0,
+    "completion_tokens": 64319,
+    "reasoning_tokens": 58238,
+    "cost_usd": 0.042014,
+    "calls_per_message": 0.917,
+    "mean_ms_per_message": 2975.61
+   },
+   "translate": {
+    "calls": 40,
+    "prompt_tokens": 16203,
+    "cached_tokens": 0,
+    "completion_tokens": 32296,
+    "reasoning_tokens": 19194,
+    "cost_usd": 0.021808,
+    "calls_per_message": 0.667,
+    "mean_ms_per_message": 1478.63
+   }
+  },
+  "by_lang_mode": {
+   "en": {
+    "n": 20,
+    "script_match": 0.9,
+    "language_match": 0.9,
+    "answered_grounded": 0.467,
+    "correct_refusal": 0.75,
+    "retrieval_doc_recall": 0.878
+   },
+   "ne_deva": {
+    "n": 20,
+    "script_match": 1.0,
+    "language_match": null,
+    "answered_grounded": 0.385,
+    "correct_refusal": 0.4,
+    "retrieval_doc_recall": 0.25
+   },
+   "ne_latin": {
+    "n": 15,
+    "script_match": 0.0,
+    "language_match": 0.0,
+    "answered_grounded": 0.7,
+    "correct_refusal": 0.333,
+    "retrieval_doc_recall": 0.6
+   },
+   "mixed": {
+    "n": 5,
+    "script_match": 1.0,
+    "language_match": null,
+    "answered_grounded": 0.333,
+    "correct_refusal": 1.0,
+    "retrieval_doc_recall": 0.333
+   }
+  },
+  "failures": {
+   "ungrounded": [
+    [
+     "c008",
+     [
+      "You can cancel auto-renewal with 7-day notice.",
+      "The branches are Thamel, Baluwatar, and Jhamsikhel."
+     ]
+    ],
+    [
+     "c009",
+     [
+      "Payments clear in a few hours, up to 24 hours.",
+      "If the membership is still inactive after the clearing time, the customer can bring a receipt and ID to any branch.",
+      "If the membership is still inactive after the clearing time, the customer can call the business.",
+      "If the membership is still inactive after the clearing time, the customer can email a receipt to support@pulsefitness.com.np."
+     ]
+    ],
+    [
+     "c011",
+     [
+      "Customers can book Spin classes at the desk."
+     ]
+    ],
+    [
+     "c015",
+     [
+      "The student discount does not apply to branch surcharges.",
+      "Add-on fees (e.g., All-Branch) are full price.",
+      "Customers must bring a photo ID when signing up.",
+      "Customers must bring a health form when signing up."
+     ]
+    ],
+    [
+     "c016",
+     [
+      "The registration fee is NRs 1,500 per employee unless covered by the employer.",
+      "The sales team replies within 2 business days."
+     ]
+    ],
+    [
+     "c019",
+     [
+      "NPR 60,000 is below the price of the 12-month Premium plan at Thamel.",
+      "Customers must visit the Thamel desk or call with ID to get an exact quote."
+     ]
+    ],
+    [
+     "c025",
+     [
+      "सौना थमेल, बालुवाटार, झम्सिखेल तीनै शाखामा उपलब्ध छ।",
+      "झम्सिखेलमा प्रिमियम योजना साथ सौना प्रयोग गर्न अतिरिक्त रु ५००/महिना लाग्छ।"
+     ]
+    ],
+    [
+     "c029",
+     [
+      "फोन 01-555-000, WhatsApp/इमेल, वा काउन्टरबाट बुकिङ गर्न सकिन्छ।",
+      "बुकिङ पछि पुष्टि सन्देश पाउनुहुनेछ।"
+     ]
+    ],
+    [
+     "c031",
+     [
+      "सामान्य सदस्यता (बेसिक, प्लस, प्रिमियम) मा उमेर प्रतिबन्ध छैन",
+      "१६-वर्ष मुनिका लागि अभिभावकको सहमति आवश्यक पर्न सक्छ",
+      "सदस्यता लिँदा फोटो-सहितको परिचयपत्र ल्याउनुपर्छ"
+     ]
+    ],
+    [
+     "c033",
+     [
+      "Membership, registration, one-day pass, and locker rental prices are the same across all branches."
+     ]
+    ],
+    [
+     "c034",
+     [
+      "Pulse Fitness Nepal does not sell protein powder.",
+      "Pulse Fitness Nepal does not sell other supplements."
+     ]
+    ],
+    [
+     "c035",
+     [
+      "झम्सिखेलमा योग समूह कक्षा १०:००-४:०० भित्र चल्छ।",
+      "पुरुष/सामान्य कक्षा अन्य समयमा हुन सक्छ।"
+     ]
+    ],
+    [
+     "c038",
+     [
+      "Pulse Fitness Nepal offers group classes such as Aerobics, Zumba, HIIT, and Yoga.",
+      "Boxing classes are not available."
+     ]
+    ],
+    [
+     "c039",
+     [
+      "Health declaration form is required for the gym.",
+      "Photo ID is required for the gym.",
+      "There is an exception for pregnant women regarding the age limit or trial rules.",
+      "Doctor's advice is mandatory before exercising."
+     ]
+    ],
+    [
+     "c045",
+     [
+      "A health form is required for the student discount."
+     ]
+    ],
+    [
+     "c047",
+     [
+      "eSewa is accepted at Thamel, Baluwatar, and Jhamsikhel branches."
+     ]
+    ],
+    [
+     "c053",
+     [
+      "A sauna add-on is available for an additional fee."
+     ]
+    ],
+    [
+     "c054",
+     [
+      "Free Wi-Fi is available to members at the gym.",
+      "The Wi-Fi password can be obtained at the front counter of each branch.",
+      "The Wi-Fi password can be obtained via the member portal or app.",
+      "The same process for obtaining the Wi-Fi password applies at Thamel, Baluwatar, and Jhamsikhel branches.",
+      "New members can log in to the portal after membership to view the password."
+     ]
+    ],
+    [
+     "c056",
+     [
+      "Group classes include Zumba, Yoga, and HIIT"
+     ]
+    ]
+   ],
+   "missed_refusals": [
+    "c009",
+    "c024",
+    "c032",
+    "c033",
+    "c054",
+    "c055"
+   ],
+   "false_refusals": [
+    "c030",
+    "c059"
+   ],
+   "not_answering": [
+    "c001",
+    "c002",
+    "c007",
+    "c035",
+    "c039"
+   ],
+   "script_mismatch": [
+    "c001",
+    "c007",
+    "c041",
+    "c042",
+    "c043",
+    "c044",
+    "c045",
+    "c046",
+    "c047",
+    "c048",
+    "c049",
+    "c050",
+    "c051",
+    "c052",
+    "c053",
+    "c054",
+    "c055"
+   ],
+   "language_mismatch": [
+    "c001",
+    "c007",
+    "c041",
+    "c042",
+    "c043",
+    "c044",
+    "c045",
+    "c046",
+    "c047",
+    "c048",
+    "c049",
+    "c050",
+    "c051",
+    "c052",
+    "c053",
+    "c054",
+    "c055"
+   ]
+  }
+ }
+}

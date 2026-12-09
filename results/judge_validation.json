@@ -1,0 +1,73 @@
+{
+ "judge_model": "qwen/qwen3.8-27b",
+ "labels": "corrected",
+ "by_kind": {
+  "positive": {
+   "n": 40,
+   "agree": 37
+  },
+  "corrupted": {
+   "n": 16,
+   "agree": 16
+  },
+  "flipped": {
+   "n": 11,
+   "agree": 11
+  },
+  "refusal": {
+   "n": 3,
+   "agree": 3
+  }
+ },
+ "agree": 67,
+ "n": 70,
+ "disagreements": [
+  {
+   "id": "c016",
+   "kind": "positive",
+   "reply": "For 25 or more employees the corporate discount is 20% off any plan, invoiced to the employer on a minimum 6-month term. Employees still pay the NPR 1,000 registration fee unless the employer covers it. Corporate enquiries are handled by the sales desk - send the company name, number of employees, preferred branch and a contact phone number and the sales team calls back within 2 working days.",
+   "verdict": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Employees still pay the NPR 1,000 registration fee unless the employer covers it"
+    ],
+    "answers_question": true,
+    "n_claims": 7
+   }
+  },
+  {
+   "id": "c018",
+   "kind": "positive",
+   "reply": "No, there is no car parking at Thamel - only 6 two-wheeler slots, first come first served, and the lanes around Chaksibari Marg are too narrow for cars. Most members use the paid lot on Amrit Marg, about 4 minutes walk. Baluwatar does have free car parking for 12 vehicles.",
+   "verdict": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "Most members use the paid lot on Amrit Marg."
+    ],
+    "answers_question": true,
+    "n_claims": 7
+   }
+  },
+  {
+   "id": "c059",
+   "kind": "positive",
+   "reply": "Sabai branch Dashain ko pahilo din (Ghatasthapana) banda huncha; Dashain ka baaki din public holiday bhaye Sunday ko samaya anusar khulcha.",
+   "verdict": {
+    "refused": false,
+    "grounded": false,
+    "unsupported": [
+     "All branches are closed on the first day of Dashain (Ghatasthapana)."
+    ],
+    "answers_question": true,
+    "n_claims": 2
+   }
+  }
+ ],
+ "judge_cost_this_run": {
+  "calls": 70,
+  "tokens": 75316,
+  "cost_usd": 0
+ }
+}

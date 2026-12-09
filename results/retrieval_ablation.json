@@ -1,0 +1,94 @@
+{
+ "baseline (keyword overlap, 800-char windows)": {
+  "recall@3": {
+   "all": 0.554,
+   "en": 0.878,
+   "ne_deva": 0.208,
+   "ne_latin": 0.6,
+   "mixed": 0.167
+  },
+  "recall@4": {
+   "all": 0.579,
+   "en": 0.878,
+   "ne_deva": 0.25,
+   "ne_latin": 0.6,
+   "mixed": 0.333
+  },
+  "recall@5": {
+   "all": 0.579,
+   "en": 0.878,
+   "ne_deva": 0.25,
+   "ne_latin": 0.6,
+   "mixed": 0.333
+  }
+ },
+ "bm25": {
+  "recall@3": {
+   "all": 0.558,
+   "en": 0.822,
+   "ne_deva": 0.208,
+   "ne_latin": 0.5,
+   "mixed": 0.833
+  },
+  "recall@4": {
+   "all": 0.617,
+   "en": 0.844,
+   "ne_deva": 0.292,
+   "ne_latin": 0.6,
+   "mixed": 0.833
+  },
+  "recall@5": {
+   "all": 0.637,
+   "en": 0.9,
+   "ne_deva": 0.292,
+   "ne_latin": 0.6,
+   "mixed": 0.833
+  }
+ },
+ "bm25 + char n-grams": {
+  "recall@3": {
+   "all": 0.571,
+   "en": 0.822,
+   "ne_deva": 0.25,
+   "ne_latin": 0.5,
+   "mixed": 0.833
+  },
+  "recall@4": {
+   "all": 0.642,
+   "en": 0.878,
+   "ne_deva": 0.333,
+   "ne_latin": 0.6,
+   "mixed": 0.833
+  },
+  "recall@5": {
+   "all": 0.642,
+   "en": 0.878,
+   "ne_deva": 0.333,
+   "ne_latin": 0.6,
+   "mixed": 0.833
+  }
+ },
+ "bm25 + n-grams + bilingual lexicon (used)": {
+  "recall@3": {
+   "all": 0.917,
+   "en": 0.911,
+   "ne_deva": 0.958,
+   "ne_latin": 0.9,
+   "mixed": 0.833
+  },
+  "recall@4": {
+   "all": 0.954,
+   "en": 0.911,
+   "ne_deva": 1.0,
+   "ne_latin": 1.0,
+   "mixed": 0.833
+  },
+  "recall@5": {
+   "all": 0.967,
+   "en": 0.911,
+   "ne_deva": 1.0,
+   "ne_latin": 1.0,
+   "mixed": 1.0
+  }
+ }
+}
