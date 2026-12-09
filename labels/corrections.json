@@ -1,0 +1,18 @@
+{
+  "c041": {
+    "set": {"reference_answer": "Monthly: Basic NPR 3,500, Plus NPR 5,200, Premium NPR 8,500. Registration fee NPR 1,000 one time, waived on 12-month plans."},
+    "reason": "Reference says Plus is NPR 4,500. kb/04-membership-pricing.md and kb/05-mulya-suchi-ne.md both say 5,200, as does the c001 reference. A judge or string metric scored against this label rewards a wrong price. Found by `python eval.py audit-labels`, which requires every figure in every reference to be stated in its gold docs (the reply-time figure check allows sums like 5,500 - 1,000 and so misses it)."
+  },
+  "c059": {
+    "set": {"reference_answer": "Sabai branch Dashain ko pahilo din (Ghatasthapana) banda huncha; Dashain ka baaki din public holiday bhaye Sunday ko samaya anusar khulcha."},
+    "reason": "Reference says all branches close for all five days of Dashain. kb/03-opening-hours.md says they close on the first day only and run Sunday hours on other public holidays. (The KB line itself is contradictory: it calls Ghatasthapana 'a normal day', but Ghatasthapana is the first day of Dashain. Reported in NOTES.md, not silently fixed.)"
+  },
+  "c030": {
+    "set": {"kb_answerable": false, "reference_answer": null},
+    "reason": "Marked answerable with reference '42 days left' and kb_doc_ids []. No KB document holds member account data, so the only honest reply is a hand-off. The label rewards a fabricated answer."
+  },
+  "c009": {
+    "set": {"expected_lead_fields": {"name": null, "phone": null, "preferred_branch": null}},
+    "reason": "Labels 'Order id 7781920334' as the customer's phone. It is introduced as an order id and fails the profile's own rule (mobiles start 97/98, landlines 01). Capturing it would put an order number into the CRM as a lead phone."
+  }
+}
