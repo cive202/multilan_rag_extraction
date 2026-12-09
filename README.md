@@ -1,5 +1,7 @@
 # AI Engineer — take-home exercise
 
+> **Solution:** read [NOTES.md](NOTES.md) first. Eval: `python eval.py all`. Results: [results/comparison.md](results/comparison.md).
+
 A multilingual customer-support bot has to answer questions from a small knowledge base and
 capture lead details, in English, Nepali (Devanagari) and romanized Nepali — cheaply, and
 with numbers you can defend.
@@ -40,7 +42,7 @@ python baseline.py               # all 60 messages
 ```
 
 The baseline uses whichever SDK it finds a key for — `OPENAI_API_KEY` or
-`ANTHROPIC_API_KEY`. Set `PROVIDER=openai` or `PROVIDER=anthropic` if you have both. You are
+`ANTHROPIC_API_KEY`, or `GROQ_API_KEY` (OpenAI-compatible, optional `GROQ_API_KEY_1..N` rotated on rate limits). Set `PROVIDER=openai`, `anthropic` or `groq` if you have both. You are
 free to use a different provider entirely in your own solution.
 
 ### API keys
