@@ -38,6 +38,8 @@ CONVERSATIONS = ROOT / "conversations.jsonl"
 # Hardcoded on purpose. There is no routing and no fallback.
 OPENAI_MODEL = "gpt-4o"
 ANTHROPIC_MODEL = "claude-sonnet-5-5"
+GROQ_MODEL = "llama-3.3-70b-versatile"
+GROQ_BASE_URL = "https://api.groq.com/openai/v1"
 
 MAX_REPLY_CHARS = 300
 
@@ -70,8 +72,23 @@ class Provider:
         requested = os.environ.get("PROVIDER", "").strip().lower()
         has_openai = bool(os.environ.get("OPENAI_API_KEY"))
         has_anthropic = bool(os.environ.get("ANTHROPIC_API_KEY"))
+        # Groq: GROQ_API_KEY plus optional GROQ_API_KEY_1..N, rotated on rate limits.
+        groq_keys = [os.environ.get("GROQ_API_KEY", "")] + [
+            v for k, v in sorted(os.environ.items()) if re.fullmatch(r"GROQ_API_KEY_\d+", k)
+        ]
+        groq_keys = [k.strip() for k in dict.fromkeys(groq_keys) if k and k.strip()]
+        has_groq = bool(groq_keys)
 
-        if requested == "openai" or (not requested and has_openai):
+        if requested == "groq" or (not requested and has_groq and not has_openai and not has_anthropic):
+            if not has_groq:
+                sys.exit("PROVIDER=groq but GROQ_API_KEY is not set.")
+            from openai import OpenAI
+
+            self.name = "groq"
+            self.model = os.environ.get("GROQ_MODEL", GROQ_MODEL)
+            self._groq_clients = [OpenAI(api_key=k, base_url=GROQ_BASE_URL) for k in groq_keys]
+            self._client = self._groq_clients[0]
+        elif requested == "openai" or (not requested and has_openai):
             if not has_openai:
                 sys.exit("PROVIDER=openai but OPENAI_API_KEY is not set.")
             from openai import OpenAI
@@ -89,7 +106,7 @@ class Provider:
             self._client = anthropic.Anthropic()
         else:
             sys.exit(
-                "No provider key found. Set OPENAI_API_KEY or ANTHROPIC_API_KEY, "
+                "No provider key found. Set GROQ_API_KEY, OPENAI_API_KEY or ANTHROPIC_API_KEY, "
                 "or run with --mock."
             )
 
@@ -98,12 +115,16 @@ class Provider:
             usage.add(_approx_tokens(prompt) + 40)
             return _mock_reply(prompt)
 
-        if self.name == "openai":
-            resp = self._client.chat.completions.create(
+        if self.name in ("openai", "groq"):
+            kwargs = dict(
                 model=self.model,
                 temperature=temperature,
                 messages=[{"role": "user", "content": prompt}],
             )
+            if self.name == "groq":
+                resp = self._groq_create(kwargs)
+            else:
+                resp = self._client.chat.completions.create(**kwargs)
             usage.add(resp.usage.total_tokens if resp.usage else 0)
             return (resp.choices[0].message.content or "").strip()
 
@@ -115,6 +136,32 @@ class Provider:
         )
         usage.add(resp.usage.input_tokens + resp.usage.output_tokens)
         return "".join(b.text for b in resp.content if b.type == "text").strip()
+
+
+def _groq_create(self, kwargs):
+    """Try each Groq key in turn; rotate on 429, back off once all are limited."""
+    import openai
+
+    n = len(self._groq_clients)
+    for attempt in range(3):
+        for _ in range(max(n, 1)):
+            try:
+                return self._client.chat.completions.create(**kwargs)
+            except openai.RateLimitError:
+                self._groq_clients.append(self._groq_clients.pop(0))
+                self._client = self._groq_clients[0]
+            except openai.AuthenticationError:
+                # Invalid key: drop it if another key is available.
+                if len(self._groq_clients) == 1:
+                    raise
+                self._groq_clients.pop(0)
+                self._client = self._groq_clients[0]
+                n -= 1
+        time.sleep(2 ** attempt)
+    return self._client.chat.completions.create(**kwargs)
+
+
+Provider._groq_create = _groq_create
 
 
 def _approx_tokens(text: str) -> int:
